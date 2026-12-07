@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-23 22:29:27 UTC",
-  "count": 473,
+  "updated_at": "2026-12-07 21:02:13 UTC",
+  "count": 482,
   "models": [
     {
       "provider_slug": "aion-labs",
@@ -71,7 +71,7 @@
       "description": "Aion 3.5 Mini is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models. It is the smaller, lower-cost sibling of Aion 3.5 and uses...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000007",
+        "prompt_per_token": "7E-7",
         "completion_per_token": "0.0000014",
         "prompt_per_1m": 0.7,
         "completion_per_1m": 1.4
@@ -123,7 +123,7 @@
       "description": "Aion-2.0 is a variant of DeepSeek V3.2 optimized for immersive roleplaying and storytelling. It is particularly strong at introducing tension, crises, and conflict into stories, making narratives feel more engaging....",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.0000008",
+        "prompt_per_token": "8E-7",
         "completion_per_token": "0.0000016",
         "prompt_per_1m": 0.8,
         "completion_per_1m": 1.6
@@ -213,7 +213,7 @@
       "description": "Aion-3.0 Mini is a multi-model roleplaying and storytelling system from AionLabs, built on the DeepSeek family of models. It uses a collaborative generation process in which multiple specialized models each...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.0000007",
+        "prompt_per_token": "7E-7",
         "completion_per_token": "0.0000014",
         "prompt_per_1m": 0.7,
         "completion_per_1m": 1.4
@@ -258,7 +258,7 @@
       "description": "Aion-RP-Llama-3.1-8B ranks the highest in the character evaluation portion of the RPBench-Auto benchmark, a roleplaying-specific variant of Arena-Hard-Auto, where LLMs evaluate each other’s responses. It is a fine-tuned base model...",
       "context_length": 32768,
       "pricing": {
-        "prompt_per_token": "0.0000008",
+        "prompt_per_token": "8E-7",
         "completion_per_token": "0.0000016",
         "prompt_per_1m": 0.8,
         "completion_per_1m": 1.6
@@ -279,6 +279,62 @@
       ]
     },
     {
+      "id": "amazon/ergo-1.0",
+      "created": 1796147413,
+      "canonical_slug": "amazon/ergo-1.0-20261201",
+      "top_provider": {
+        "context_length": 1048568,
+        "max_completion_tokens": 131072,
+        "is_moderated": true
+      },
+      "expiration_date": null,
+      "name": "Amazon Ergo",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "context_length": 1048576,
+      "provider_slug": "amazon",
+      "pricing": {
+        "prompt_per_token": "0.000001",
+        "completion_per_token": "0.000003",
+        "prompt_per_1m": 1.0,
+        "completion_per_1m": 3.0
+      },
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true
+      }
+    },
+    {
       "provider_slug": "amazon",
       "usage_rank": null,
       "usage_tokens_7d": 0,
@@ -295,10 +351,10 @@
       "description": "Nova 2 Lite is a fast, cost-effective reasoning model for everyday workloads that can process text, images, and videos to generate text. Nova 2 Lite demonstrates standout capabilities in processing...",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.0000003",
-        "completion_per_token": "0.0000025",
-        "prompt_per_1m": 0.3,
-        "completion_per_1m": 2.5
+        "prompt_per_token": "3.3E-7",
+        "completion_per_token": "0.00000275",
+        "prompt_per_1m": 0.33,
+        "completion_per_1m": 2.75
       },
       "architecture": {
         "modality": "text+image+file+video->text",
@@ -344,8 +400,8 @@
       "description": "Amazon Nova Lite 1.0 is a very low-cost multimodal model from Amazon that focused on fast processing of image, video, and text inputs to generate text output. Amazon Nova Lite...",
       "context_length": 300000,
       "pricing": {
-        "prompt_per_token": "0.00000006",
-        "completion_per_token": "0.00000024",
+        "prompt_per_token": "6E-8",
+        "completion_per_token": "2.4E-7",
         "prompt_per_1m": 0.06,
         "completion_per_1m": 0.24
       },
@@ -385,8 +441,8 @@
       "description": "Amazon Nova Micro 1.0 is a text-only model that delivers the lowest latency responses in the Amazon Nova family of models at a very low cost. With a context length...",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "0.000000035",
-        "completion_per_token": "0.00000014",
+        "prompt_per_token": "3.5E-8",
+        "completion_per_token": "1.4E-7",
         "prompt_per_1m": 0.035,
         "completion_per_1m": 0.14
       },
@@ -466,7 +522,7 @@
       "description": "Amazon Nova Pro 1.0 is a capable multimodal model from Amazon focused on providing a combination of accuracy, speed, and cost for a wide range of tasks. As of December...",
       "context_length": 300000,
       "pricing": {
-        "prompt_per_token": "0.0000008",
+        "prompt_per_token": "8E-7",
         "completion_per_token": "0.0000032",
         "prompt_per_1m": 0.8,
         "completion_per_1m": 3.2
@@ -737,10 +793,10 @@
       "description": "This model always redirects to the latest model in the Claude Fable family.",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.00001",
-        "completion_per_token": "0.00005",
-        "prompt_per_1m": 10.0,
-        "completion_per_1m": 50.0
+        "prompt_per_token": "0.000008",
+        "completion_per_token": "0.00004",
+        "prompt_per_1m": 8.0,
+        "completion_per_1m": 40.0
       },
       "architecture": {
         "modality": "text+image+file->text",
@@ -846,7 +902,7 @@
       "description": "Claude Haiku 4.5 is Anthropic’s fastest and most efficient model, delivering near-frontier intelligence at a fraction of the cost and latency of larger Claude models. Matching Claude Sonnet 4’s performance...",
       "context_length": 200000,
       "pricing": {
-        "prompt_per_token": "0.0000005",
+        "prompt_per_token": "5E-7",
         "completion_per_token": "0.0000025",
         "prompt_per_1m": 0.5,
         "completion_per_1m": 2.5
@@ -896,8 +952,8 @@
       "description": "Claude Haiku 5.5 is Anthropic's small, fast model for high-volume, cost-sensitive work such as summarization, subagents, and browser use. It succeeds Claude Haiku 4.5 with stronger coding, computer use, and...",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000005",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "5E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.5
       },
@@ -955,8 +1011,8 @@
       "description": "Claude Haiku 5.5 is Anthropic's small, fast model for high-volume, cost-sensitive work such as summarization, subagents, and browser use. It succeeds Claude Haiku 4.5 with stronger coding, computer use, and...",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.00000005",
-        "completion_per_token": "0.00000025",
+        "prompt_per_token": "5E-8",
+        "completion_per_token": "2.5E-7",
         "prompt_per_1m": 0.05,
         "completion_per_1m": 0.25
       },
@@ -1013,8 +1069,8 @@
       "description": "This model always redirects to the latest model in the Claude Haiku family.",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000005",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "5E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.5
       },
@@ -2512,7 +2568,8 @@
           "high"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "bytedance-seed",
@@ -2631,7 +2688,7 @@
       "description": "Seed 2.1 Turbo is a multimodal model from ByteDance Seed for coding and long-horizon agent workflows. It is suited for end-to-end software delivery, multi-step task execution, and understanding visual and...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000005",
+        "prompt_per_token": "5E-7",
         "completion_per_token": "0.0000025",
         "prompt_per_1m": 0.5,
         "completion_per_1m": 2.5
@@ -2739,7 +2796,7 @@
       "description": "Seed-2.0-Lite is a versatile, cost‑efficient enterprise workhorse that delivers strong multimodal and agent capabilities while offering noticeably lower latency, making it a practical default choice for most production workloads across...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000025",
+        "prompt_per_token": "2.5E-7",
         "completion_per_token": "0.000002",
         "prompt_per_1m": 0.25,
         "completion_per_1m": 2.0
@@ -2798,8 +2855,8 @@
       "description": "Seed-2.0-mini targets latency-sensitive, high-concurrency, and cost-sensitive scenarios, emphasizing fast response and flexible inference deployment. It delivers performance comparable to ByteDance-Seed-1.6, supports 256k context, four reasoning effort modes (minimal/low/medium/high), multimodal understanding,...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000004",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "4E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.4
       },
@@ -2857,8 +2914,8 @@
       "description": "UI-TARS-1.5 is a multimodal vision-language agent optimized for GUI-based environments, including desktop interfaces, web browsers, mobile systems, and games. Built by ByteDance, it builds upon the UI-TARS framework with reinforcement...",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000002",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "2E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.2
       },
@@ -2949,7 +3006,7 @@
       "description": "Command A+ is Cohere's flagship model for enterprise agentic workflows. It accepts text and image inputs with a 192K context window, supports native tool calling with strict tool schemas, structured...",
       "context_length": 192000,
       "pricing": {
-        "prompt_per_token": "0.0000003",
+        "prompt_per_token": "3E-7",
         "completion_per_token": "0.0000015",
         "prompt_per_1m": 0.3,
         "completion_per_1m": 1.5
@@ -3000,8 +3057,8 @@
       "description": "command-r-08-2024 is an update of the [Command R](/models/cohere/command-r) with improved performance for multilingual retrieval-augmented generation (RAG) and tool use. More broadly, it is better at math, code and reasoning and...",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "0.00000015",
-        "completion_per_token": "0.0000006",
+        "prompt_per_token": "1.5E-7",
+        "completion_per_token": "6E-7",
         "prompt_per_1m": 0.15,
         "completion_per_1m": 0.6
       },
@@ -3092,8 +3149,8 @@
       "description": "Command R7B (12-2024) is a small, fast update of the Command R+ model, delivered in December 2024. It excels at RAG, tool use, agents, and similar tasks requiring complex reasoning...",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "0.0000000375",
-        "completion_per_token": "0.00000015",
+        "prompt_per_token": "3.75E-8",
+        "completion_per_token": "1.5E-7",
         "prompt_per_1m": 0.0375,
         "completion_per_1m": 0.15
       },
@@ -3185,10 +3242,10 @@
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000000035",
-        "completion_per_token": "0.0000005",
-        "prompt_per_1m": 0.035,
-        "completion_per_1m": 0.5
+        "prompt_per_token": "2E-8",
+        "completion_per_token": "2E-7",
+        "prompt_per_1m": 0.02,
+        "completion_per_1m": 0.2
       },
       "architecture": {
         "modality": "text+image->text",
@@ -3253,10 +3310,10 @@
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.0000001035",
-        "completion_per_token": "0.000008",
-        "prompt_per_1m": 0.1035,
-        "completion_per_1m": 8.0
+        "prompt_per_token": "1.259E-7",
+        "completion_per_token": "0.0000044",
+        "prompt_per_1m": 0.1259,
+        "completion_per_1m": 4.4
       },
       "architecture": {
         "modality": "text->text",
@@ -3317,10 +3374,10 @@
       "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
       "context_length": 163840,
       "pricing": {
-        "prompt_per_token": "0.0000002574",
-        "completion_per_token": "0.0000010287",
-        "prompt_per_1m": 0.2574,
-        "completion_per_1m": 1.0287
+        "prompt_per_token": "3.2E-7",
+        "completion_per_token": "8.9E-7",
+        "prompt_per_1m": 0.32,
+        "completion_per_1m": 0.89
       },
       "architecture": {
         "modality": "text->text",
@@ -3366,10 +3423,10 @@
       "description": "DeepSeek V3, a 685B-parameter, mixture-of-experts model, is the latest iteration of the flagship chat model family from the DeepSeek team. It succeeds the [DeepSeek V3](/deepseek/deepseek-chat-v3) model and performs really well...",
       "context_length": 163840,
       "pricing": {
-        "prompt_per_token": "0.00000029",
-        "completion_per_token": "0.00000114",
-        "prompt_per_1m": 0.29,
-        "completion_per_1m": 1.14
+        "prompt_per_token": "2.5E-7",
+        "completion_per_token": "0.000001",
+        "prompt_per_1m": 0.25,
+        "completion_per_1m": 1.0
       },
       "architecture": {
         "modality": "text->text",
@@ -3412,8 +3469,8 @@
       "description": "DeepSeek-V3.1 is a large hybrid reasoning model (671B parameters, 37B active) that supports both thinking and non-thinking modes via prompt templates. It extends the DeepSeek-V3 base with a two-phase long-context...",
       "context_length": 163840,
       "pricing": {
-        "prompt_per_token": "0.00000025",
-        "completion_per_token": "0.00000095",
+        "prompt_per_token": "2.5E-7",
+        "completion_per_token": "9.5E-7",
         "prompt_per_1m": 0.25,
         "completion_per_1m": 0.95
       },
@@ -3468,7 +3525,7 @@
       "description": "DeepSeek-V3.1 Terminus is an update to [DeepSeek V3.1](/deepseek/deepseek-chat-v3.1) that maintains the model's original capabilities while addressing issues reported by users, including language consistency and agent capabilities, further optimizing the model's...",
       "context_length": 163840,
       "pricing": {
-        "prompt_per_token": "0.00000027",
+        "prompt_per_token": "2.7E-7",
         "completion_per_token": "0.000001",
         "prompt_per_1m": 0.27,
         "completion_per_1m": 1.0
@@ -3516,10 +3573,10 @@
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
       "context_length": 163840,
       "pricing": {
-        "prompt_per_token": "0.00000026",
-        "completion_per_token": "0.00000038",
-        "prompt_per_1m": 0.26,
-        "completion_per_1m": 0.38
+        "prompt_per_token": "2.8E-7",
+        "completion_per_token": "4.2E-7",
+        "prompt_per_1m": 0.28,
+        "completion_per_1m": 0.42
       },
       "architecture": {
         "modality": "text->text",
@@ -3573,8 +3630,8 @@
       "description": "DeepSeek-V3.2-Exp is an experimental large language model released by DeepSeek as an intermediate step between V3.1 and future architectures. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
       "context_length": 163840,
       "pricing": {
-        "prompt_per_token": "0.00000027",
-        "completion_per_token": "0.00000041",
+        "prompt_per_token": "2.7E-7",
+        "completion_per_token": "4.1E-7",
         "prompt_per_1m": 0.27,
         "completion_per_1m": 0.41
       },
@@ -3621,10 +3678,10 @@
       "description": "DeepSeek V4 Flash is an efficiency-optimized Mixture-of-Experts model from DeepSeek with 284B total parameters and 13B activated parameters, supporting a 1M-token context window. It is designed for fast inference and...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000000091",
-        "completion_per_token": "0.000000182",
-        "prompt_per_1m": 0.091,
-        "completion_per_1m": 0.182
+        "prompt_per_token": "9E-8",
+        "completion_per_token": "1.8E-7",
+        "prompt_per_1m": 0.09,
+        "completion_per_1m": 0.18
       },
       "architecture": {
         "modality": "text->text",
@@ -3686,10 +3743,10 @@
       "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000000119",
-        "completion_per_token": "0.000000238",
-        "prompt_per_1m": 0.119,
-        "completion_per_1m": 0.238
+        "prompt_per_token": "6E-8",
+        "completion_per_token": "1.8E-7",
+        "prompt_per_1m": 0.06,
+        "completion_per_1m": 0.18
       },
       "architecture": {
         "modality": "text->text",
@@ -3753,10 +3810,10 @@
       "description": "This model always redirects to the latest model in the DeepSeek V4 Flash family.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000000059",
-        "completion_per_token": "0.0000003",
-        "prompt_per_1m": 0.059,
-        "completion_per_1m": 0.3
+        "prompt_per_token": "4.58E-8",
+        "completion_per_token": "2.7E-7",
+        "prompt_per_1m": 0.0458,
+        "completion_per_1m": 0.27
       },
       "architecture": {
         "modality": "text->text",
@@ -3820,8 +3877,8 @@
       "description": "DeepSeek V4 Flash Vision Exp is an experimental vision-enabled version of [DeepSeek V4 Flash 0731](https://openrouter.ai/deepseek/deepseek-v4-flash-0731) from DeepSeek, adding image understanding while matching the base model on text capabilities including agents,...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.0000002156",
-        "completion_per_token": "0.0000006468",
+        "prompt_per_token": "2.156E-7",
+        "completion_per_token": "6.468E-7",
         "prompt_per_1m": 0.2156,
         "completion_per_1m": 0.6468
       },
@@ -3886,10 +3943,10 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "9E-7",
-        "completion_per_token": "0.0000015",
-        "prompt_per_1m": 0.9,
-        "completion_per_1m": 1.5
+        "prompt_per_token": "6.5586E-7",
+        "completion_per_token": "0.0000015639",
+        "prompt_per_1m": 0.65586,
+        "completion_per_1m": 1.5639
       },
       "architecture": {
         "modality": "text->text",
@@ -3950,10 +4007,10 @@
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "1.11E-7",
-        "completion_per_token": "0.00000444",
-        "prompt_per_1m": 0.111,
-        "completion_per_1m": 4.44
+        "prompt_per_token": "1.259E-7",
+        "completion_per_token": "0.0000044",
+        "prompt_per_1m": 0.1259,
+        "completion_per_1m": 4.4
       },
       "architecture": {
         "modality": "text->text",
@@ -4014,10 +4071,10 @@
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000000045",
-        "completion_per_token": "0.0000005",
-        "prompt_per_1m": 0.045,
-        "completion_per_1m": 0.5
+        "prompt_per_token": "5.03E-8",
+        "completion_per_token": "4.8E-7",
+        "prompt_per_1m": 0.0503,
+        "completion_per_1m": 0.48
       },
       "architecture": {
         "modality": "text+image->text",
@@ -4082,8 +4139,8 @@
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000005",
-        "completion_per_token": "0.00000015",
+        "prompt_per_token": "5E-8",
+        "completion_per_token": "1.5E-7",
         "prompt_per_1m": 0.05,
         "completion_per_1m": 0.15
       },
@@ -4148,9 +4205,9 @@
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "3E-8",
+        "prompt_per_token": "2E-8",
         "completion_per_token": "2E-7",
-        "prompt_per_1m": 0.03,
+        "prompt_per_1m": 0.02,
         "completion_per_1m": 0.2
       },
       "architecture": {
@@ -4216,7 +4273,7 @@
       "description": "May 28th update to the [original DeepSeek R1](/deepseek/deepseek-r1) Performance on par with [OpenAI o1](/openai/o1), but open-sourced and with fully open reasoning tokens. It's 671B parameters in size, with 37B active...",
       "context_length": 163840,
       "pricing": {
-        "prompt_per_token": "0.0000005",
+        "prompt_per_token": "5E-7",
         "completion_per_token": "0.00000215",
         "prompt_per_1m": 0.5,
         "completion_per_1m": 2.15
@@ -4319,7 +4376,7 @@
       "description": "Glimpse is a multimodal visual reasoning model from Elorian, built for visual understanding and complex visual reasoning in the physical world. It reasons directly over images and video rather than...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000006",
+        "prompt_per_token": "6E-7",
         "completion_per_token": "0.000003",
         "prompt_per_1m": 0.6,
         "completion_per_1m": 3.0
@@ -4547,8 +4604,8 @@
       "description": "Gemini 2.5 Flash-Lite is a lightweight reasoning model in the Gemini 2.5 family, optimized for ultra-low latency and cost efficiency. It offers improved throughput, faster token generation, and better performance...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000004",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "4E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.4
       },
@@ -4701,7 +4758,7 @@
       "description": "Gemini 3 Flash Preview is a high speed, high value thinking model designed for agentic workflows, multi turn chat, and coding assistance. It delivers near Pro level reasoning and tool...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.0000005",
+        "prompt_per_token": "5E-7",
         "completion_per_token": "0.000003",
         "prompt_per_1m": 0.5,
         "completion_per_1m": 3.0
@@ -4762,7 +4819,7 @@
       "description": "Gemini 3 Flash Preview is a high speed, high value thinking model designed for agentic workflows, multi turn chat, and coding assistance. It delivers near Pro level reasoning and tool...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000025",
+        "prompt_per_token": "2.5E-7",
         "completion_per_token": "0.0000015",
         "prompt_per_1m": 0.25,
         "completion_per_1m": 1.5
@@ -4823,7 +4880,7 @@
       "description": "Gemini 3.1 Flash Lite is Google’s GA high-efficiency multimodal model optimized for low-latency, high-volume workloads. It supports text, image, video, audio, and PDF inputs, and is designed for lightweight agentic...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000025",
+        "prompt_per_token": "2.5E-7",
         "completion_per_token": "0.0000015",
         "prompt_per_1m": 0.25,
         "completion_per_1m": 1.5
@@ -4885,8 +4942,8 @@
       "description": "Gemini 3.1 Flash Lite is Google’s GA high-efficiency multimodal model optimized for low-latency, high-volume workloads. It supports text, image, video, audio, and PDF inputs, and is designed for lightweight agentic...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000000125",
-        "completion_per_token": "0.00000075",
+        "prompt_per_token": "1.25E-7",
+        "completion_per_token": "7.5E-7",
         "prompt_per_1m": 0.125,
         "completion_per_1m": 0.75
       },
@@ -4947,7 +5004,7 @@
       "description": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini 2.5 Flash performance across...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000025",
+        "prompt_per_token": "2.5E-7",
         "completion_per_token": "0.0000015",
         "prompt_per_1m": 0.25,
         "completion_per_1m": 1.5
@@ -5245,7 +5302,7 @@
       "description": "Gemini 3.5 Flash is Google's high-efficiency multimodal model, bringing near-Pro level coding and reasoning at Flash-tier cost and speed. It is highly optimized for coding proficiency and parallel agentic execution...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000075",
+        "prompt_per_token": "7.5E-7",
         "completion_per_token": "0.0000045",
         "prompt_per_1m": 0.75,
         "completion_per_1m": 4.5
@@ -5306,7 +5363,7 @@
       "description": "Gemini 3.5 Flash Lite is a high-efficiency model from Google with upgraded agentic capabilities. It is suited for subagents that execute focused tasks within complex, multi-agent workflows.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.0000003",
+        "prompt_per_token": "3E-7",
         "completion_per_token": "0.0000025",
         "prompt_per_1m": 0.3,
         "completion_per_1m": 2.5
@@ -5367,7 +5424,7 @@
       "description": "Gemini 3.5 Flash Lite is a high-efficiency model from Google with upgraded agentic capabilities. It is suited for subagents that execute focused tasks within complex, multi-agent workflows.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000015",
+        "prompt_per_token": "1.5E-7",
         "completion_per_token": "0.00000125",
         "prompt_per_1m": 0.15,
         "completion_per_1m": 1.25
@@ -5426,7 +5483,7 @@
       "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000075",
+        "prompt_per_token": "7.5E-7",
         "completion_per_token": "0.00000375",
         "prompt_per_1m": 0.75,
         "completion_per_1m": 3.75
@@ -5487,7 +5544,7 @@
       "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000000375",
+        "prompt_per_token": "3.75E-7",
         "completion_per_token": "0.000001875",
         "prompt_per_1m": 0.375,
         "completion_per_1m": 1.875
@@ -5546,7 +5603,7 @@
       "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000075",
+        "prompt_per_token": "7.5E-7",
         "completion_per_token": "0.00000375",
         "prompt_per_1m": 0.75,
         "completion_per_1m": 3.75
@@ -5606,7 +5663,7 @@
       "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000000375",
+        "prompt_per_token": "3.75E-7",
         "completion_per_token": "0.000001875",
         "prompt_per_1m": 0.375,
         "completion_per_1m": 1.875
@@ -5664,7 +5721,7 @@
       "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000000825",
+        "prompt_per_token": "8.25E-7",
         "completion_per_token": "0.000004125",
         "prompt_per_1m": 0.825,
         "completion_per_1m": 4.125
@@ -5724,7 +5781,7 @@
       "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000000375",
+        "prompt_per_token": "3.75E-7",
         "completion_per_token": "0.000001875",
         "prompt_per_1m": 0.375,
         "completion_per_1m": 1.875
@@ -5782,10 +5839,10 @@
       "description": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000002",
-        "completion_per_token": "0.00001",
-        "prompt_per_1m": 2.0,
-        "completion_per_1m": 10.0
+        "prompt_per_token": "0.000004",
+        "completion_per_token": "0.00002",
+        "prompt_per_1m": 4.0,
+        "completion_per_1m": 20.0
       },
       "architecture": {
         "modality": "text+image+file+audio+video->text",
@@ -5841,10 +5898,10 @@
       "description": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000001",
-        "completion_per_token": "0.000005",
-        "prompt_per_1m": 1.0,
-        "completion_per_1m": 5.0
+        "prompt_per_token": "0.000002",
+        "completion_per_token": "0.00001",
+        "prompt_per_1m": 2.0,
+        "completion_per_1m": 10.0
       },
       "architecture": {
         "modality": "text+image+file+audio+video->text",
@@ -5898,10 +5955,10 @@
       "context_length": 1048576,
       "provider_slug": "google",
       "pricing": {
-        "prompt_per_token": "0.000002",
-        "completion_per_token": "0.00001",
-        "prompt_per_1m": 2.0,
-        "completion_per_1m": 10.0
+        "prompt_per_token": "0.000004",
+        "completion_per_token": "0.00002",
+        "prompt_per_1m": 4.0,
+        "completion_per_1m": 20.0
       },
       "architecture": {
         "modality": "text+image+file+audio+video->text",
@@ -6073,10 +6130,10 @@
       "description": "This model always redirects to the latest model in the Gemini Flash family.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000075",
-        "completion_per_token": "0.00000375",
-        "prompt_per_1m": 0.75,
-        "completion_per_1m": 3.75
+        "prompt_per_token": "0.0000015",
+        "completion_per_token": "0.0000075",
+        "prompt_per_1m": 1.5,
+        "completion_per_1m": 7.5
       },
       "architecture": {
         "modality": "text+image+file+audio+video->text",
@@ -6133,10 +6190,10 @@
       "description": "This model always redirects to the latest model in the Gemini Pro family.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000002",
-        "completion_per_token": "0.00001",
-        "prompt_per_1m": 2.0,
-        "completion_per_1m": 10.0
+        "prompt_per_token": "0.000004",
+        "completion_per_token": "0.00002",
+        "prompt_per_1m": 4.0,
+        "completion_per_1m": 20.0
       },
       "architecture": {
         "modality": "text+image+file+audio+video->text",
@@ -6192,8 +6249,8 @@
       "description": "Gemma 2 27B by Google is an open model built from the same research and technology used to create the [Gemini models](/models?q=gemini). Gemma models are well-suited for a variety of...",
       "context_length": 8192,
       "pricing": {
-        "prompt_per_token": "0.00000065",
-        "completion_per_token": "0.00000065",
+        "prompt_per_token": "6.5E-7",
+        "completion_per_token": "6.5E-7",
         "prompt_per_1m": 0.65,
         "completion_per_1m": 0.65
       },
@@ -6236,8 +6293,8 @@
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.00000005",
-        "completion_per_token": "0.00000015",
+        "prompt_per_token": "5E-8",
+        "completion_per_token": "1.5E-7",
         "prompt_per_1m": 0.05,
         "completion_per_1m": 0.15
       },
@@ -6286,10 +6343,10 @@
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.00000008",
-        "completion_per_token": "0.00000035",
+        "prompt_per_token": "8E-8",
+        "completion_per_token": "1.6E-7",
         "prompt_per_1m": 0.08,
-        "completion_per_1m": 0.35
+        "completion_per_1m": 0.16
       },
       "architecture": {
         "modality": "text+image->text",
@@ -6338,8 +6395,8 @@
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.00000005",
-        "completion_per_token": "0.0000001",
+        "prompt_per_token": "5E-8",
+        "completion_per_token": "1E-7",
         "prompt_per_1m": 0.05,
         "completion_per_1m": 0.1
       },
@@ -6388,10 +6445,10 @@
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000003",
-        "prompt_per_1m": 0.1,
-        "completion_per_1m": 0.3
+        "prompt_per_token": "4.455E-8",
+        "completion_per_token": "1.6335E-7",
+        "prompt_per_1m": 0.04455,
+        "completion_per_1m": 0.16335
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -6497,8 +6554,8 @@
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000002",
-        "completion_per_token": "0.0000004",
+        "prompt_per_token": "2E-7",
+        "completion_per_token": "4E-7",
         "prompt_per_1m": 0.2,
         "completion_per_1m": 0.4
       },
@@ -6712,8 +6769,8 @@
       "description": "Granite 4.2 8B is a dense reasoning model from IBM. It is suited for mathematics, code generation, multilingual dialogue, and agentic workflows that need multi-step reasoning. It supports full, low-effort,...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.00000006",
-        "completion_per_token": "0.00000015",
+        "prompt_per_token": "6E-8",
+        "completion_per_token": "1.5E-7",
         "prompt_per_1m": 0.06,
         "completion_per_1m": 0.15
       },
@@ -6938,8 +6995,8 @@
       "description": "*Ling-3.0-flash* is a *124B-parameter Mixture-of-Experts (MoE) model*, with approximately *5.1B parameters activated per token*. The model is designed with *token efficiency and production-scale agentic inference* as key priorities, enabling developers...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.000000021",
-        "completion_per_token": "0.000000063",
+        "prompt_per_token": "2.1E-8",
+        "completion_per_token": "6.3E-8",
         "prompt_per_1m": 0.021,
         "completion_per_1m": 0.063
       },
@@ -6994,8 +7051,8 @@
       "description": "Ling 3.0 Flash VL builds on Ling 3.0 Flash (124B total / 5.5B active MoE from InclusionAI), further strengthening its language capabilities while adding native visual perception and advanced visual...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.00000006",
-        "completion_per_token": "0.00000018",
+        "prompt_per_token": "6E-8",
+        "completion_per_token": "1.8E-7",
         "prompt_per_1m": 0.06,
         "completion_per_1m": 0.18
       },
@@ -7051,10 +7108,10 @@
       "description": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total.",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.000000075",
-        "completion_per_token": "0.000000225",
-        "prompt_per_1m": 0.075,
-        "completion_per_1m": 0.225
+        "prompt_per_token": "3E-7",
+        "completion_per_token": "9E-7",
+        "prompt_per_1m": 0.3,
+        "completion_per_1m": 0.9
       },
       "architecture": {
         "modality": "text->text",
@@ -7140,6 +7197,61 @@
       "reasoning": {
         "mandatory": false,
         "default_enabled": true
+      },
+      "catalog_unavailable": true
+    },
+    {
+      "id": "inclusionai/lingsante-3.1-air-vl",
+      "created": 1795705284,
+      "canonical_slug": "inclusionai/lingsante-3.1-air-vl-20261126",
+      "top_provider": {
+        "context_length": 131072,
+        "max_completion_tokens": 32768,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "inclusionAI: LingSante 3.1 Air VL",
+      "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
+      "context_length": 131072,
+      "provider_slug": "inclusionai",
+      "pricing": {
+        "prompt_per_token": "1.2E-7",
+        "completion_per_token": "3.6E-7",
+        "prompt_per_1m": 0.12,
+        "completion_per_1m": 0.36
+      },
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true
       }
     },
     {
@@ -7159,8 +7271,8 @@
       "description": "Schematron V2 Small is a 3B-parameter HTML-to-JSON extraction model from Inference.net. It prioritizes extraction quality for complex schemas and long pages. Extraction instructions must be supplied through a JSON schema...",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "0.00000005",
-        "completion_per_token": "0.00000023",
+        "prompt_per_token": "5E-8",
+        "completion_per_token": "2.3E-7",
         "prompt_per_1m": 0.05,
         "completion_per_1m": 0.23
       },
@@ -7206,8 +7318,8 @@
       "description": "Schematron V2 Turbo is a 3B-parameter HTML-to-JSON extraction model from Inference.net. It prioritizes throughput for high-volume extraction workloads. Extraction instructions must be supplied through a JSON schema in response_format rather...",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "0.00000003",
-        "completion_per_token": "0.00000015",
+        "prompt_per_token": "3E-8",
+        "completion_per_token": "1.5E-7",
         "prompt_per_1m": 0.03,
         "completion_per_1m": 0.15
       },
@@ -7251,8 +7363,8 @@
       "context_length": 261795,
       "provider_slug": "kt",
       "pricing": {
-        "prompt_per_token": "0.0000002",
-        "completion_per_token": "0.0000008",
+        "prompt_per_token": "2E-7",
+        "completion_per_token": "8E-7",
         "prompt_per_1m": 0.2,
         "completion_per_1m": 0.8
       },
@@ -7411,8 +7523,8 @@
       "description": "LFM2.5-24B-A2B is a mixture-of-experts reasoning model from Liquid AI with 24B total and 2.45B active parameters. It always reasons before answering and is built for agents that call tools. Liquid...",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "0.00000005",
-        "completion_per_token": "0.0000007",
+        "prompt_per_token": "5E-8",
+        "completion_per_token": "7E-7",
         "prompt_per_1m": 0.05,
         "completion_per_1m": 0.7
       },
@@ -7673,10 +7785,10 @@
       "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 70B instruct-tuned version is optimized for high quality dialogue usecases. It has demonstrated strong...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.0000004",
-        "completion_per_token": "0.0000004",
-        "prompt_per_1m": 0.4,
-        "completion_per_1m": 0.4
+        "prompt_per_token": "7.2E-7",
+        "completion_per_token": "7.2E-7",
+        "prompt_per_1m": 0.72,
+        "completion_per_1m": 0.72
       },
       "architecture": {
         "modality": "text->text",
@@ -7722,8 +7834,8 @@
       "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.00000005",
-        "completion_per_token": "0.00000008",
+        "prompt_per_token": "5E-8",
+        "completion_per_token": "8E-8",
         "prompt_per_1m": 0.05,
         "completion_per_1m": 0.08
       },
@@ -7818,10 +7930,10 @@
       "description": "Llama 3.2 3B is a 3-billion-parameter multilingual large language model, optimized for advanced natural language processing tasks like dialogue generation, reasoning, and summarization. Designed with the latest transformer architecture, it...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.0000000509",
-        "completion_per_token": "0.000000335",
-        "prompt_per_1m": 0.0509,
-        "completion_per_1m": 0.335
+        "prompt_per_token": "5E-8",
+        "completion_per_token": "3.3E-7",
+        "prompt_per_1m": 0.05,
+        "completion_per_1m": 0.33
       },
       "architecture": {
         "modality": "text->text",
@@ -7866,10 +7978,10 @@
       "description": "The Meta Llama 3.3 multilingual large language model (LLM) is a pretrained and instruction tuned generative model in 70B (text in/text out). The Llama 3.3 instruction tuned text only model...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.00000032",
-        "prompt_per_1m": 0.1,
-        "completion_per_1m": 0.32
+        "prompt_per_token": "5.9E-7",
+        "completion_per_token": "7.9E-7",
+        "prompt_per_1m": 0.59,
+        "completion_per_1m": 0.79
       },
       "architecture": {
         "modality": "text->text",
@@ -7917,10 +8029,10 @@
       "description": "Llama 4 Maverick 17B Instruct (128E) is a high-capacity multimodal language model from Meta, built on a mixture-of-experts (MoE) architecture with 128 experts and 17 billion active parameters per forward...",
       "context_length": 524288,
       "pricing": {
-        "prompt_per_token": "0.0000001875",
-        "completion_per_token": "0.0000006525",
-        "prompt_per_1m": 0.1875,
-        "completion_per_1m": 0.6525
+        "prompt_per_token": "3.5E-7",
+        "completion_per_token": "0.000001",
+        "prompt_per_1m": 0.35,
+        "completion_per_1m": 1.0
       },
       "architecture": {
         "modality": "text+image->text",
@@ -7968,8 +8080,8 @@
       "description": "Llama 4 Scout 17B Instruct (16E) is a mixture-of-experts (MoE) language model developed by Meta, activating 17 billion parameters out of a total of 109B. It supports native multimodal input...",
       "context_length": 1310720,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000003",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "3E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.3
       },
@@ -8018,8 +8130,8 @@
       "description": "Llama Guard 4 is a Llama 4 Scout-derived multimodal pretrained model, fine-tuned for content safety classification. Similar to previous versions, it can be used to classify content in both LLM...",
       "context_length": 163840,
       "pricing": {
-        "prompt_per_token": "0.00000018",
-        "completion_per_token": "0.00000018",
+        "prompt_per_token": "1.8E-7",
+        "completion_per_token": "1.8E-7",
         "prompt_per_1m": 0.18,
         "completion_per_1m": 0.18
       },
@@ -8062,8 +8174,8 @@
       "context_length": 1048576,
       "provider_slug": "meta",
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000005",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "5E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.5
       },
@@ -8125,7 +8237,7 @@
       "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.0000003",
+        "prompt_per_token": "3E-7",
         "completion_per_token": "0.0000012",
         "prompt_per_1m": 0.3,
         "completion_per_1m": 1.2
@@ -8308,8 +8420,8 @@
       "description": "Muse Spark 1.2 contributor tier is a reasoning model from Meta designed for developers who want to start building at an even lower cost. It’s meaningfully cheaper than Muse Spark...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000002",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "2E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.2
       },
@@ -8429,8 +8541,8 @@
       "description": "Muse Spark 1.3 Contributor is the cost-efficient contributor tier of Meta’s multimodal reasoning model for experimentation, learning, and early-stage agentic, multi-agent, and coding workflows. It is designed to track information...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000002",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "2E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.2
       },
@@ -8620,8 +8732,8 @@
       "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. At 14 billion...",
       "context_length": 16384,
       "pricing": {
-        "prompt_per_token": "0.00000007",
-        "completion_per_token": "0.00000014",
+        "prompt_per_token": "7E-8",
+        "completion_per_token": "1.4E-7",
         "prompt_per_1m": 0.07,
         "completion_per_1m": 0.14
       },
@@ -8843,10 +8955,10 @@
       "description": "MiniMax-M2.5 is a SOTA large language model designed for real-world productivity. Trained in a diverse range of complex real-world digital working environments, M2.5 builds upon the coding expertise of M2.1...",
       "context_length": 204800,
       "pricing": {
-        "prompt_per_token": "0.00000027",
-        "completion_per_token": "0.00000095",
-        "prompt_per_1m": 0.27,
-        "completion_per_1m": 0.95
+        "prompt_per_token": "3E-7",
+        "completion_per_token": "0.0000012",
+        "prompt_per_1m": 0.3,
+        "completion_per_1m": 1.2
       },
       "architecture": {
         "modality": "text->text",
@@ -8899,10 +9011,10 @@
       "description": "MiniMax-M2.7 is a next-generation large language model designed for autonomous, real-world productivity and continuous improvement. Built to actively participate in its own evolution, M2.7 integrates advanced agentic capabilities through multi-agent...",
       "context_length": 204800,
       "pricing": {
-        "prompt_per_token": "0.0000003",
-        "completion_per_token": "0.0000012",
-        "prompt_per_1m": 0.3,
-        "completion_per_1m": 1.2
+        "prompt_per_token": "6E-7",
+        "completion_per_token": "0.0000018",
+        "prompt_per_1m": 0.6,
+        "completion_per_1m": 1.8
       },
       "architecture": {
         "modality": "text->text",
@@ -8952,7 +9064,7 @@
       "description": "MiniMax-M3 is a multimodal foundation model from MiniMax. It supports text, image, and video inputs with text output, a 1M-token context window, and is suited for long-horizon agentic work, coding,...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.0000003",
+        "prompt_per_token": "3E-7",
         "completion_per_token": "0.0000012",
         "prompt_per_1m": 0.3,
         "completion_per_1m": 1.2
@@ -9007,10 +9119,10 @@
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000015",
-        "completion_per_token": "0.0000006",
-        "prompt_per_1m": 0.15,
-        "completion_per_1m": 0.6
+        "prompt_per_token": "7.5E-8",
+        "completion_per_token": "3E-7",
+        "prompt_per_1m": 0.075,
+        "completion_per_1m": 0.3
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -9043,6 +9155,60 @@
         "tools",
         "top_k",
         "top_logprobs",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low"
+        ],
+        "default_effort": "max"
+      }
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "created": 1796311489,
+      "canonical_slug": "minimax/minimax-m4-20261203",
+      "top_provider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 524288,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "MiniMax: MiniMax M4",
+      "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
+      "context_length": 1000000,
+      "provider_slug": "minimax",
+      "pricing": {
+        "prompt_per_token": "8E-7",
+        "completion_per_token": "0.0000031",
+        "prompt_per_1m": 0.8,
+        "completion_per_1m": 3.1
+      },
+      "architecture": {
+        "modality": "text+image+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "temperature",
+        "tool_choice",
+        "tools",
         "top_p"
       ],
       "reasoning": {
@@ -9204,8 +9370,8 @@
       "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
       "context_length": 256000,
       "pricing": {
-        "prompt_per_token": "0.0000003",
-        "completion_per_token": "0.0000009",
+        "prompt_per_token": "3E-7",
+        "completion_per_token": "9E-7",
         "prompt_per_1m": 0.3,
         "completion_per_1m": 0.9
       },
@@ -9251,8 +9417,8 @@
       "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
       "context_length": 256000,
       "pricing": {
-        "prompt_per_token": "0.00000015",
-        "completion_per_token": "0.00000045",
+        "prompt_per_token": "1.5E-7",
+        "completion_per_token": "4.5E-7",
         "prompt_per_1m": 0.15,
         "completion_per_1m": 0.45
       },
@@ -9279,8 +9445,7 @@
         "tool_choice",
         "tools",
         "top_p"
-      ],
-      "catalog_unavailable": true
+      ]
     },
     {
       "provider_slug": "mistralai",
@@ -9345,8 +9510,8 @@
       "description": "The largest model in the Ministral 3 family, Ministral 3 14B offers frontier capabilities and performance comparable to its larger Mistral Small 3.2 24B counterpart. A powerful and efficient language...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000002",
-        "completion_per_token": "0.0000002",
+        "prompt_per_token": "2E-7",
+        "completion_per_token": "2E-7",
         "prompt_per_1m": 0.2,
         "completion_per_1m": 0.2
       },
@@ -9391,8 +9556,8 @@
       "description": "The smallest model in the Ministral 3 family, Ministral 3 3B is a powerful, efficient tiny language model with vision capabilities.",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000001",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "1E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.1
       },
@@ -9437,8 +9602,8 @@
       "description": "A balanced model in the Ministral 3 family, Ministral 3 8B is a powerful, efficient tiny language model with vision capabilities.",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000015",
-        "completion_per_token": "0.00000015",
+        "prompt_per_token": "1.5E-7",
+        "completion_per_token": "1.5E-7",
         "prompt_per_1m": 0.15,
         "completion_per_1m": 0.15
       },
@@ -9483,8 +9648,8 @@
       "description": "A balanced model in the Ministral 3 family, Ministral 3 8B is a powerful, efficient tiny language model with vision capabilities.",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.000000075",
-        "completion_per_token": "0.000000075",
+        "prompt_per_token": "7.5E-8",
+        "completion_per_token": "7.5E-8",
         "prompt_per_1m": 0.075,
         "completion_per_1m": 0.075
       },
@@ -9510,8 +9675,7 @@
         "tool_choice",
         "tools",
         "top_p"
-      ],
-      "catalog_unavailable": true
+      ]
     },
     {
       "provider_slug": "mistralai",
@@ -9530,7 +9694,7 @@
       "description": "Mistral Large 3 2512 is Mistral’s most capable model to date, featuring a sparse mixture-of-experts architecture with 41B active parameters (675B total), and released under the Apache 2.0 license.",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000005",
+        "prompt_per_token": "5E-7",
         "completion_per_token": "0.0000015",
         "prompt_per_1m": 0.5,
         "completion_per_1m": 1.5
@@ -9577,8 +9741,8 @@
       "description": "Mistral Large 3 2512 is Mistral’s most capable model to date, featuring a sparse mixture-of-experts architecture with 41B active parameters (675B total), and released under the Apache 2.0 license.",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000025",
-        "completion_per_token": "0.00000075",
+        "prompt_per_token": "2.5E-7",
+        "completion_per_token": "7.5E-7",
         "prompt_per_1m": 0.25,
         "completion_per_1m": 0.75
       },
@@ -9605,8 +9769,7 @@
         "tool_choice",
         "tools",
         "top_p"
-      ],
-      "catalog_unavailable": true
+      ]
     },
     {
       "provider_slug": "mistralai",
@@ -9625,7 +9788,7 @@
       "description": "Mistral Large 4 is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window with up...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.0000007",
+        "prompt_per_token": "7E-7",
         "completion_per_token": "0.0000021",
         "prompt_per_1m": 0.7,
         "completion_per_1m": 2.1
@@ -9885,7 +10048,7 @@
       "description": "Mistral Medium 3.5 is a dense 128B instruction-following model from Mistral AI. It supports text and image inputs with text output, and is designed for agentic workflows, coding, and complex...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000075",
+        "prompt_per_token": "7.5E-7",
         "completion_per_token": "0.00000375",
         "prompt_per_1m": 0.75,
         "completion_per_1m": 3.75
@@ -9943,8 +10106,8 @@
       "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.000000029",
-        "completion_per_token": "0.00000003",
+        "prompt_per_token": "2.9E-8",
+        "completion_per_token": "3E-8",
         "prompt_per_1m": 0.029,
         "completion_per_1m": 0.03
       },
@@ -9994,8 +10157,8 @@
       "description": "Mistral Small 3 is a 24B-parameter language model optimized for low-latency performance across common AI tasks. Released under the Apache 2.0 license, it features both pre-trained and instruction-tuned versions designed...",
       "context_length": 32768,
       "pricing": {
-        "prompt_per_token": "0.00000005",
-        "completion_per_token": "0.00000008",
+        "prompt_per_token": "5E-8",
+        "completion_per_token": "8E-8",
         "prompt_per_1m": 0.05,
         "completion_per_1m": 0.08
       },
@@ -10041,8 +10204,8 @@
       "description": "Mistral Small 3.1 24B Instruct is an upgraded variant of Mistral Small 3 (2501), featuring 24 billion parameters with advanced multimodal capabilities. It provides state-of-the-art performance in text-based reasoning and...",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "0.000000351",
-        "completion_per_token": "0.000000555",
+        "prompt_per_token": "3.51E-7",
+        "completion_per_token": "5.55E-7",
         "prompt_per_1m": 0.351,
         "completion_per_1m": 0.555
       },
@@ -10092,8 +10255,8 @@
       "description": "Mistral-Small-3.2-24B-Instruct-2506 is an updated 24B parameter model from Mistral optimized for instruction following, repetition reduction, and improved function calling. Compared to the 3.1 release, version 3.2 significantly improves accuracy on...",
       "context_length": 256000,
       "pricing": {
-        "prompt_per_token": "0.000000075",
-        "completion_per_token": "0.0000002",
+        "prompt_per_token": "7.5E-8",
+        "completion_per_token": "2E-7",
         "prompt_per_1m": 0.075,
         "completion_per_1m": 0.2
       },
@@ -10144,8 +10307,8 @@
       "description": "Mistral Small 4 is the next major release in the Mistral Small family, unifying the capabilities of several flagship Mistral models into a single system. It combines strong reasoning from...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000015",
-        "completion_per_token": "0.0000006",
+        "prompt_per_token": "1.5E-7",
+        "completion_per_token": "6E-7",
         "prompt_per_1m": 0.15,
         "completion_per_1m": 0.6
       },
@@ -10202,8 +10365,8 @@
       "description": "Mistral Small 4 is the next major release in the Mistral Small family, unifying the capabilities of several flagship Mistral models into a single system. It combines strong reasoning from...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.000000075",
-        "completion_per_token": "0.0000003",
+        "prompt_per_token": "7.5E-8",
+        "completion_per_token": "3E-7",
         "prompt_per_1m": 0.075,
         "completion_per_1m": 0.3
       },
@@ -10353,8 +10516,8 @@
       "description": "Voxtral Small is an enhancement of Mistral Small 3, incorporating state-of-the-art audio input capabilities while retaining best-in-class text performance. It excels at speech transcription, translation and audio understanding. Input audio...",
       "context_length": 32768,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000003",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "3E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.3
       },
@@ -10635,7 +10798,7 @@
       "description": "Kimi K2.5 is Moonshot AI's native multimodal model, delivering state-of-the-art visual coding capability and a self-directed agent swarm paradigm. Built on Kimi K2 with continued pretraining over approximately 15T mixed...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000005",
+        "prompt_per_token": "5E-7",
         "completion_per_token": "0.0000025",
         "prompt_per_1m": 0.5,
         "completion_per_1m": 2.5
@@ -10693,10 +10856,10 @@
       "description": "Kimi K2.6 is Moonshot AI's next-generation multimodal model, designed for long-horizon coding, coding-driven UI/UX generation, and multi-agent orchestration. It handles complex end-to-end coding tasks across Python, Rust, and Go, and...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000065",
-        "completion_per_token": "0.00000341",
-        "prompt_per_1m": 0.65,
-        "completion_per_1m": 3.41
+        "prompt_per_token": "9.5E-7",
+        "completion_per_token": "0.000004",
+        "prompt_per_1m": 0.95,
+        "completion_per_1m": 4.0
       },
       "architecture": {
         "modality": "text+image->text",
@@ -10752,9 +10915,9 @@
       "description": "MoonshotAI: Kimi K2.7 Code is a coding-focused model in Moonshot AI's Kimi K2 family, built to complete end-to-end programming tasks reliably over long contexts. It uses a native multimodal mixture-of-experts...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000006",
+        "prompt_per_token": "6.3E-7",
         "completion_per_token": "0.0000035",
-        "prompt_per_1m": 0.6,
+        "prompt_per_1m": 0.63,
         "completion_per_1m": 3.5
       },
       "architecture": {
@@ -10811,10 +10974,10 @@
       "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000000192",
-        "completion_per_token": "0.000015",
+        "prompt_per_token": "1.92E-7",
+        "completion_per_token": "0.0000159",
         "prompt_per_1m": 0.192,
-        "completion_per_1m": 15.0
+        "completion_per_1m": 15.9
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -10942,10 +11105,10 @@
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000002",
-        "completion_per_token": "0.00001",
-        "prompt_per_1m": 2.0,
-        "completion_per_1m": 10.0
+        "prompt_per_token": "2.53E-7",
+        "completion_per_token": "0.0000081",
+        "prompt_per_1m": 0.253,
+        "completion_per_1m": 8.1
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -11002,10 +11165,10 @@
       "description": "This model always redirects to the latest model in the Kimi family.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.0000001495",
-        "completion_per_token": "0.00000715",
-        "prompt_per_1m": 0.1495,
-        "completion_per_1m": 7.15
+        "prompt_per_token": "1.453E-7",
+        "completion_per_token": "0.0000122894",
+        "prompt_per_1m": 0.1453,
+        "completion_per_1m": 12.2894
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -11071,7 +11234,7 @@
       "description": "Morph's fastest apply model for code edits. ~10,500 tokens/sec with 96% accuracy for rapid code transformations. The model requires the prompt to be in the following format: <instruction>{instruction}</instruction> <code>{initial_code}</code> <update>{edit_snippet}</update>...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000008",
+        "prompt_per_token": "8E-7",
         "completion_per_token": "0.0000012",
         "prompt_per_1m": 0.8,
         "completion_per_1m": 1.2
@@ -11112,7 +11275,7 @@
       "description": "Morph's high-accuracy apply model for complex code edits. ~4,500 tokens/sec with 98% accuracy for precise code transformations. The model requires the prompt to be in the following format: <instruction>{instruction}</instruction> <code>{initial_code}</code>...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000009",
+        "prompt_per_token": "9E-7",
         "completion_per_token": "0.0000019",
         "prompt_per_1m": 0.9,
         "completion_per_1m": 1.9
@@ -11153,8 +11316,8 @@
       "description": "One of the highest performing and most popular fine-tunes of Llama 2 13B, with rich descriptions and roleplay. #merge",
       "context_length": 8192,
       "pricing": {
-        "prompt_per_token": "0.00000008",
-        "completion_per_token": "0.00000011",
+        "prompt_per_token": "8E-8",
+        "completion_per_token": "1.1E-7",
         "prompt_per_1m": 0.08,
         "completion_per_1m": 0.11
       },
@@ -11510,8 +11673,8 @@
       "description": "NVIDIA Nemotron 3 Nano 30B A3B is a small language MoE model with highest compute efficiency and accuracy for developers to build specialized agentic AI systems. The model is fully...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000006",
-        "completion_per_token": "0.00000024",
+        "prompt_per_token": "6E-8",
+        "completion_per_token": "2.4E-7",
         "prompt_per_1m": 0.06,
         "completion_per_1m": 0.24
       },
@@ -11615,10 +11778,10 @@
       "description": "NVIDIA Nemotron 3 Super is a 120B-parameter open hybrid MoE model, activating just 12B parameters for maximum compute efficiency and accuracy in complex multi-agent applications. Built on a hybrid Mamba-Transformer...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.0000003",
-        "completion_per_token": "0.0000024",
-        "prompt_per_1m": 0.3,
-        "completion_per_1m": 2.4
+        "prompt_per_token": "7.5E-8",
+        "completion_per_token": "4E-7",
+        "prompt_per_1m": 0.075,
+        "completion_per_1m": 0.4
       },
       "architecture": {
         "modality": "text->text",
@@ -11737,10 +11900,10 @@
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000006",
-        "completion_per_token": "0.0000024",
-        "prompt_per_1m": 0.6,
-        "completion_per_1m": 2.4
+        "prompt_per_token": "2.5E-7",
+        "completion_per_token": "0.000002",
+        "prompt_per_1m": 0.25,
+        "completion_per_1m": 2.0
       },
       "architecture": {
         "modality": "text->text",
@@ -11951,10 +12114,10 @@
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000007",
-        "completion_per_token": "0.0000002",
-        "prompt_per_1m": 0.07,
-        "completion_per_1m": 0.2
+        "prompt_per_token": "6E-8",
+        "completion_per_token": "1.6E-7",
+        "prompt_per_1m": 0.06,
+        "completion_per_1m": 0.16
       },
       "architecture": {
         "modality": "text->text",
@@ -12052,10 +12215,10 @@
       "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000015",
-        "completion_per_token": "0.0000005",
+        "prompt_per_token": "1.5E-7",
+        "completion_per_token": "4.7E-7",
         "prompt_per_1m": 0.15,
-        "completion_per_1m": 0.5
+        "completion_per_1m": 0.47
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -12159,10 +12322,10 @@
       "description": "This model always redirects to the latest model in the GPT Astra family.",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.00001",
-        "completion_per_token": "0.00005",
-        "prompt_per_1m": 10.0,
-        "completion_per_1m": 50.0
+        "prompt_per_token": "0.000008",
+        "completion_per_token": "0.00004",
+        "prompt_per_1m": 8.0,
+        "completion_per_1m": 40.0
       },
       "architecture": {
         "modality": "text+image+file->text",
@@ -12268,7 +12431,7 @@
       "description": "A cost-efficient version of GPT Audio. The new snapshot features an upgraded decoder for more natural sounding voices and maintains better voice consistency. Input is priced at $0.60 per million...",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "0.0000006",
+        "prompt_per_token": "6E-7",
         "completion_per_token": "0.0000024",
         "prompt_per_1m": 0.6,
         "completion_per_1m": 2.4
@@ -12360,8 +12523,8 @@
       "description": "This model always redirects to the latest model in the GPT Luna family.",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000005",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "5E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.5
       },
@@ -12420,7 +12583,7 @@
       "description": "This model always redirects to the latest model in the GPT Mini family.",
       "context_length": 400000,
       "pricing": {
-        "prompt_per_token": "0.00000075",
+        "prompt_per_token": "7.5E-7",
         "completion_per_token": "0.0000045",
         "prompt_per_1m": 0.75,
         "completion_per_1m": 4.5
@@ -13074,7 +13237,7 @@
       "description": "GPT-4.1 Mini is a mid-sized model delivering performance competitive with GPT-4o at substantially lower latency and cost. It retains a 1 million token context window and scores 45.1% on hard...",
       "context_length": 1047576,
       "pricing": {
-        "prompt_per_token": "0.0000004",
+        "prompt_per_token": "4E-7",
         "completion_per_token": "0.0000016",
         "prompt_per_1m": 0.4,
         "completion_per_1m": 1.6
@@ -13119,8 +13282,8 @@
       "description": "GPT-4.1 Mini is a mid-sized model delivering performance competitive with GPT-4o at substantially lower latency and cost. It retains a 1 million token context window and scores 45.1% on hard...",
       "context_length": 1047576,
       "pricing": {
-        "prompt_per_token": "0.0000002",
-        "completion_per_token": "0.0000008",
+        "prompt_per_token": "2E-7",
+        "completion_per_token": "8E-7",
         "prompt_per_1m": 0.2,
         "completion_per_1m": 0.8
       },
@@ -13163,8 +13326,8 @@
       "description": "For tasks that demand low latency, GPT‑4.1 nano is the fastest and cheapest model in the GPT-4.1 series. It delivers exceptional performance at a small size with its 1 million...",
       "context_length": 1047576,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000004",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "4E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.4
       },
@@ -13512,8 +13675,8 @@
       "description": "GPT-4o mini is OpenAI's newest model after [GPT-4 Omni](/models/openai/gpt-4o), supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable...",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "0.00000015",
-        "completion_per_token": "0.0000006",
+        "prompt_per_token": "1.5E-7",
+        "completion_per_token": "6E-7",
         "prompt_per_1m": 0.15,
         "completion_per_1m": 0.6
       },
@@ -13565,8 +13728,8 @@
       "description": "GPT-4o mini is OpenAI's newest model after [GPT-4 Omni](/models/openai/gpt-4o), supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable...",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "0.00000015",
-        "completion_per_token": "0.0000006",
+        "prompt_per_token": "1.5E-7",
+        "completion_per_token": "6E-7",
         "prompt_per_1m": 0.15,
         "completion_per_1m": 0.6
       },
@@ -13617,8 +13780,8 @@
       "description": "GPT-4o mini is OpenAI's newest model after [GPT-4 Omni](/models/openai/gpt-4o), supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable...",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "0.000000075",
-        "completion_per_token": "0.0000003",
+        "prompt_per_token": "7.5E-8",
+        "completion_per_token": "3E-7",
         "prompt_per_1m": 0.075,
         "completion_per_1m": 0.3
       },
@@ -13726,7 +13889,7 @@
       "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy...",
       "context_length": 400000,
       "pricing": {
-        "prompt_per_token": "0.000000625",
+        "prompt_per_token": "6.25E-7",
         "completion_per_token": "0.000005",
         "prompt_per_1m": 0.625,
         "completion_per_1m": 5.0
@@ -13782,7 +13945,7 @@
       "description": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks. It provides the same instruction-following and safety-tuning benefits as GPT-5, but with reduced latency and cost....",
       "context_length": 400000,
       "pricing": {
-        "prompt_per_token": "0.00000025",
+        "prompt_per_token": "2.5E-7",
         "completion_per_token": "0.000002",
         "prompt_per_1m": 0.25,
         "completion_per_1m": 2.0
@@ -13839,7 +14002,7 @@
       "description": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks. It provides the same instruction-following and safety-tuning benefits as GPT-5, but with reduced latency and cost....",
       "context_length": 400000,
       "pricing": {
-        "prompt_per_token": "0.000000125",
+        "prompt_per_token": "1.25E-7",
         "completion_per_token": "0.000001",
         "prompt_per_1m": 0.125,
         "completion_per_1m": 1.0
@@ -13895,8 +14058,8 @@
       "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments. While limited in reasoning depth compared to its larger...",
       "context_length": 400000,
       "pricing": {
-        "prompt_per_token": "0.00000005",
-        "completion_per_token": "0.0000004",
+        "prompt_per_token": "5E-8",
+        "completion_per_token": "4E-7",
         "prompt_per_1m": 0.05,
         "completion_per_1m": 0.4
       },
@@ -13952,8 +14115,8 @@
       "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments. While limited in reasoning depth compared to its larger...",
       "context_length": 400000,
       "pricing": {
-        "prompt_per_token": "0.000000025",
-        "completion_per_token": "0.0000002",
+        "prompt_per_token": "2.5E-8",
+        "completion_per_token": "2E-7",
         "prompt_per_1m": 0.025,
         "completion_per_1m": 0.2
       },
@@ -14172,7 +14335,7 @@
       "description": "GPT-5.1 is the latest frontier-grade model in the GPT-5 series, offering stronger general-purpose reasoning, improved instruction adherence, and a more natural conversational style compared to GPT-5. It uses adaptive reasoning...",
       "context_length": 400000,
       "pricing": {
-        "prompt_per_token": "0.000000625",
+        "prompt_per_token": "6.25E-7",
         "completion_per_token": "0.000005",
         "prompt_per_1m": 0.625,
         "completion_per_1m": 5.0
@@ -14338,7 +14501,7 @@
       "description": "GPT-5.1-Codex-Mini is a smaller and faster version of GPT-5.1-Codex",
       "context_length": 400000,
       "pricing": {
-        "prompt_per_token": "0.00000025",
+        "prompt_per_token": "2.5E-7",
         "completion_per_token": "0.000002",
         "prompt_per_1m": 0.25,
         "completion_per_1m": 2.0
@@ -14450,7 +14613,7 @@
       "description": "GPT-5.2 is the latest frontier-grade model in the GPT-5 series, offering stronger agentic and long context perfomance compared to GPT-5.1. It uses adaptive reasoning to allocate computation dynamically, responding quickly...",
       "context_length": 400000,
       "pricing": {
-        "prompt_per_token": "0.000000875",
+        "prompt_per_token": "8.75E-7",
         "completion_per_token": "0.000007",
         "prompt_per_1m": 0.875,
         "completion_per_1m": 7.0
@@ -14890,7 +15053,7 @@
       "description": "GPT-5.4 mini brings the core capabilities of GPT-5.4 to a faster, more efficient model optimized for high-throughput workloads. It supports text and image inputs with strong performance across reasoning, coding,...",
       "context_length": 400000,
       "pricing": {
-        "prompt_per_token": "0.00000075",
+        "prompt_per_token": "7.5E-7",
         "completion_per_token": "0.0000045",
         "prompt_per_1m": 0.75,
         "completion_per_1m": 4.5
@@ -14949,7 +15112,7 @@
       "description": "GPT-5.4 mini brings the core capabilities of GPT-5.4 to a faster, more efficient model optimized for high-throughput workloads. It supports text and image inputs with strong performance across reasoning, coding,...",
       "context_length": 400000,
       "pricing": {
-        "prompt_per_token": "0.000000375",
+        "prompt_per_token": "3.75E-7",
         "completion_per_token": "0.00000225",
         "prompt_per_1m": 0.375,
         "completion_per_1m": 2.25
@@ -15007,7 +15170,7 @@
       "description": "GPT-5.4 nano is the most lightweight and cost-efficient variant of the GPT-5.4 family, optimized for speed-critical and high-volume tasks. It supports text and image inputs and is designed for low-latency...",
       "context_length": 400000,
       "pricing": {
-        "prompt_per_token": "0.0000002",
+        "prompt_per_token": "2E-7",
         "completion_per_token": "0.00000125",
         "prompt_per_1m": 0.2,
         "completion_per_1m": 1.25
@@ -15066,8 +15229,8 @@
       "description": "GPT-5.4 nano is the most lightweight and cost-efficient variant of the GPT-5.4 family, optimized for speed-critical and high-volume tasks. It supports text and image inputs and is designed for low-latency...",
       "context_length": 400000,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.000000625",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "6.25E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.625
       },
@@ -15462,7 +15625,7 @@
       "description": "GPT-5.6 Luna is a fast, cost-efficient model in OpenAI's GPT-5.6 series. It is suited for high-volume, latency-sensitive tasks such as chat, classification, and lightweight agentic workflows, providing capable reasoning for...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.0000002",
+        "prompt_per_token": "2E-7",
         "completion_per_token": "0.0000012",
         "prompt_per_1m": 0.2,
         "completion_per_1m": 1.2
@@ -15522,8 +15685,8 @@
       "description": "GPT-5.6 Luna is a fast, cost-efficient model in OpenAI's GPT-5.6 series. It is suited for high-volume, latency-sensitive tasks such as chat, classification, and lightweight agentic workflows, providing capable reasoning for...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000006",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "6E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.6
       },
@@ -15581,7 +15744,7 @@
       "description": "GPT-5.6 Luna Pro is the same underlying model as [GPT-5.6 Luna](https://openrouter.ai/openai/gpt-5.6-luna), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.0000002",
+        "prompt_per_token": "2E-7",
         "completion_per_token": "0.0000012",
         "prompt_per_1m": 0.2,
         "completion_per_1m": 1.2
@@ -15641,8 +15804,8 @@
       "description": "GPT-5.6 Luna Pro is the same underlying model as [GPT-5.6 Luna](https://openrouter.ai/openai/gpt-5.6-luna), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000006",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "6E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.6
       },
@@ -15700,10 +15863,10 @@
       "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.000004",
-        "completion_per_token": "0.00002",
-        "prompt_per_1m": 4.0,
-        "completion_per_1m": 20.0
+        "prompt_per_token": "0.000005",
+        "completion_per_token": "0.00003",
+        "prompt_per_1m": 5.0,
+        "completion_per_1m": 30.0
       },
       "architecture": {
         "modality": "text+image+file->text",
@@ -15760,10 +15923,10 @@
       "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.000002",
-        "completion_per_token": "0.00001",
-        "prompt_per_1m": 2.0,
-        "completion_per_1m": 10.0
+        "prompt_per_token": "0.0000025",
+        "completion_per_token": "0.000015",
+        "prompt_per_1m": 2.5,
+        "completion_per_1m": 15.0
       },
       "architecture": {
         "modality": "text+image+file->text",
@@ -15819,10 +15982,10 @@
       "description": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.000004",
-        "completion_per_token": "0.00002",
-        "prompt_per_1m": 4.0,
-        "completion_per_1m": 20.0
+        "prompt_per_token": "0.000005",
+        "completion_per_token": "0.00003",
+        "prompt_per_1m": 5.0,
+        "completion_per_1m": 30.0
       },
       "architecture": {
         "modality": "text+image+file->text",
@@ -15879,10 +16042,10 @@
       "description": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.000002",
-        "completion_per_token": "0.00001",
-        "prompt_per_1m": 2.0,
-        "completion_per_1m": 10.0
+        "prompt_per_token": "0.0000025",
+        "completion_per_token": "0.000015",
+        "prompt_per_1m": 2.5,
+        "completion_per_1m": 15.0
       },
       "architecture": {
         "modality": "text+image+file->text",
@@ -16410,8 +16573,8 @@
       "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000005",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "5E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.5
       },
@@ -16470,8 +16633,8 @@
       "description": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol. It is suited for high-volume and latency-sensitive workloads such as chat, classification, and lightweight agentic...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.00000005",
-        "completion_per_token": "0.00000025",
+        "prompt_per_token": "5E-8",
+        "completion_per_token": "2.5E-7",
         "prompt_per_1m": 0.05,
         "completion_per_1m": 0.25
       },
@@ -16529,8 +16692,8 @@
       "description": "GPT-6 Luna Pro is the same underlying model as [GPT-6 Luna](https://openrouter.ai/openai/gpt-6-luna), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000005",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "5E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.5
       },
@@ -16589,8 +16752,8 @@
       "description": "GPT-6 Luna Pro is the same underlying model as [GPT-6 Luna](https://openrouter.ai/openai/gpt-6-luna), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.00000005",
-        "completion_per_token": "0.00000025",
+        "prompt_per_token": "5E-8",
+        "completion_per_token": "2.5E-7",
         "prompt_per_1m": 0.05,
         "completion_per_1m": 0.25
       },
@@ -17174,7 +17337,7 @@
       "description": "GPT-6.1 Terra is the mid-tier model in OpenAI's GPT-6.1 series, priced below GPT-6.1 Sol. It is suited for everyday agentic, coding, and writing work, is particularly strong at understanding screenshots...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.0000005",
+        "prompt_per_token": "5E-7",
         "completion_per_token": "0.0000025",
         "prompt_per_1m": 0.5,
         "completion_per_1m": 2.5
@@ -17286,7 +17449,7 @@
       "description": "GPT-6.1 Terra Pro is the same underlying model as [GPT-6.1 Terra](https://openrouter.ai/openai/gpt-6.1-terra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.0000005",
+        "prompt_per_token": "5E-7",
         "completion_per_token": "0.0000025",
         "prompt_per_1m": 0.5,
         "completion_per_1m": 2.5
@@ -17401,10 +17564,10 @@
       "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.000000026",
-        "completion_per_token": "0.000000095",
-        "prompt_per_1m": 0.026,
-        "completion_per_1m": 0.095
+        "prompt_per_token": "9E-8",
+        "completion_per_token": "3.6E-7",
+        "prompt_per_1m": 0.09,
+        "completion_per_1m": 0.36
       },
       "architecture": {
         "modality": "text->text",
@@ -17465,8 +17628,8 @@
       "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.0000000296",
-        "completion_per_token": "0.000000136",
+        "prompt_per_token": "2.96E-8",
+        "completion_per_token": "1.36E-7",
         "prompt_per_1m": 0.0296,
         "completion_per_1m": 0.136
       },
@@ -17526,8 +17689,8 @@
       "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.00000003",
-        "completion_per_token": "0.00000013",
+        "prompt_per_token": "3E-8",
+        "completion_per_token": "1.3E-7",
         "prompt_per_1m": 0.03,
         "completion_per_1m": 0.13
       },
@@ -17589,8 +17752,8 @@
       "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.000000024",
-        "completion_per_token": "0.000000112",
+        "prompt_per_token": "2.4E-8",
+        "completion_per_token": "1.12E-7",
         "prompt_per_1m": 0.024,
         "completion_per_1m": 0.112
       },
@@ -18342,9 +18505,9 @@
         ]
       },
       "pricing": {
-        "prompt_per_token": "0.00000005",
-        "completion_per_token": "0.0000005",
-        "prompt_per_1m": 0.05,
+        "prompt_per_token": "7E-8",
+        "completion_per_token": "5E-7",
+        "prompt_per_1m": 0.07,
         "completion_per_1m": 0.5
       }
     },
@@ -18431,7 +18594,7 @@
       "description": "Perceptron Mk1 (Mark One) is Perceptron's highest-quality vision-language model for video and embodied reasoning.** It accepts image and video inputs paired with natural language queries, and produces detailed visual understanding...",
       "context_length": 32768,
       "pricing": {
-        "prompt_per_token": "0.00000015",
+        "prompt_per_token": "1.5E-7",
         "completion_per_token": "0.0000015",
         "prompt_per_1m": 0.15,
         "completion_per_1m": 1.5
@@ -18479,7 +18642,7 @@
       "description": "Perceptron Mk1.5 is Perceptron's embodied reasoning model for physical agents. It accepts text, image, video, and audio input, and answers with text plus optional structured annotations: points, boxes, polygons, tracks,...",
       "context_length": 36864,
       "pricing": {
-        "prompt_per_token": "0.00000015",
+        "prompt_per_token": "1.5E-7",
         "completion_per_token": "0.0000015",
         "prompt_per_1m": 0.15,
         "completion_per_1m": 1.5
@@ -18944,8 +19107,8 @@
       "description": "Bonsai 2 27B is a 27B-parameter reasoning model from PrismML derived from Qwen3.8-27B. It supports coding, mathematics, tool calling, and image understanding with a 262K-token context window. Ternary compression shrinks...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.000000075",
-        "completion_per_token": "0.0000005",
+        "prompt_per_token": "7.5E-8",
+        "completion_per_token": "5E-7",
         "prompt_per_1m": 0.075,
         "completion_per_1m": 0.5
       },
@@ -19038,8 +19201,8 @@
         ]
       },
       "pricing": {
-        "prompt_per_token": "0.00000008",
-        "completion_per_token": "0.00000013",
+        "prompt_per_token": "8E-8",
+        "completion_per_token": "1.3E-7",
         "prompt_per_1m": 0.08,
         "completion_per_1m": 0.13
       }
@@ -19061,8 +19224,8 @@
       "description": "Qwen2.5 72B is the latest series of Qwen large language models. Qwen2.5 brings the following improvements upon Qwen2: - Significantly more knowledge and has greatly improved capabilities in coding and...",
       "context_length": 32768,
       "pricing": {
-        "prompt_per_token": "0.00000036",
-        "completion_per_token": "0.0000004",
+        "prompt_per_token": "3.6E-7",
+        "completion_per_token": "4E-7",
         "prompt_per_1m": 0.36,
         "completion_per_1m": 0.4
       },
@@ -19110,7 +19273,7 @@
       "description": "Qwen2.5-Coder is the latest series of Code-Specific Qwen large language models (formerly known as CodeQwen). Qwen2.5-Coder brings the following improvements upon CodeQwen1.5: - Significantly improvements in **code generation**, **code reasoning**...",
       "context_length": 32768,
       "pricing": {
-        "prompt_per_token": "0.00000066",
+        "prompt_per_token": "6.6E-7",
         "completion_per_token": "0.000001",
         "prompt_per_1m": 0.66,
         "completion_per_1m": 1.0
@@ -19156,8 +19319,8 @@
       "description": "Qwen-Plus, based on the Qwen2.5 foundation model, is a 131K context model with a balanced performance, speed, and cost combination.",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.00000026",
-        "completion_per_token": "0.00000078",
+        "prompt_per_token": "2.6E-7",
+        "completion_per_token": "7.8E-7",
         "prompt_per_1m": 0.26,
         "completion_per_1m": 0.78
       },
@@ -19252,7 +19415,7 @@
       "description": "Qwen2.5-VL is proficient in recognizing common objects such as flowers, birds, fish, and insects. It is also highly capable of analyzing texts, charts, icons, graphics, and layouts within images.",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "0.0000008",
+        "prompt_per_token": "8E-7",
         "completion_per_token": "0.000001",
         "prompt_per_1m": 0.8,
         "completion_per_1m": 1.0
@@ -19301,8 +19464,8 @@
       "description": "Qwen3-14B is a dense 14.8B parameter causal language model from the Qwen3 series, designed for both complex reasoning and efficient dialogue. It supports seamless switching between a \"thinking\" mode for...",
       "context_length": 40960,
       "pricing": {
-        "prompt_per_token": "0.00000012",
-        "completion_per_token": "0.00000024",
+        "prompt_per_token": "1.2E-7",
+        "completion_per_token": "2.4E-7",
         "prompt_per_1m": 0.12,
         "completion_per_1m": 0.24
       },
@@ -19357,10 +19520,10 @@
       "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000009",
-        "completion_per_token": "0.00000055",
-        "prompt_per_1m": 0.09,
-        "completion_per_1m": 0.55
+        "prompt_per_token": "1.4E-7",
+        "completion_per_token": "8E-7",
+        "prompt_per_1m": 0.14,
+        "completion_per_1m": 0.8
       },
       "architecture": {
         "modality": "text->text",
@@ -19456,8 +19619,8 @@
       "description": "Qwen3, the latest generation in the Qwen large language model series, features both dense and mixture-of-experts (MoE) architectures to excel in reasoning, multilingual support, and advanced agent tasks. Its unique...",
       "context_length": 40960,
       "pricing": {
-        "prompt_per_token": "0.00000012",
-        "completion_per_token": "0.0000005",
+        "prompt_per_token": "1.2E-7",
+        "completion_per_token": "5E-7",
         "prompt_per_1m": 0.12,
         "completion_per_1m": 0.5
       },
@@ -19511,8 +19674,8 @@
       "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000003",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "3E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.3
       },
@@ -19561,8 +19724,8 @@
       "description": "Qwen3-32B is a dense 32.8B parameter causal language model from the Qwen3 series, optimized for both complex reasoning and efficient dialogue. It supports seamless switching between a \"thinking\" mode for...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.00000008",
-        "completion_per_token": "0.00000028",
+        "prompt_per_token": "8E-8",
+        "completion_per_token": "2.8E-7",
         "prompt_per_1m": 0.08,
         "completion_per_1m": 0.28
       },
@@ -19618,8 +19781,8 @@
       "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000007",
-        "completion_per_token": "0.00000028",
+        "prompt_per_token": "7E-8",
+        "completion_per_token": "2.8E-7",
         "prompt_per_1m": 0.07,
         "completion_per_1m": 0.28
       },
@@ -19662,7 +19825,7 @@
       "description": "Qwen3-Coder-480B-A35B-Instruct is a Mixture-of-Experts (MoE) code generation model developed by the Qwen team. It is optimized for agentic coding tasks such as function calling, tool use, and long-context reasoning over...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000003",
+        "prompt_per_token": "3E-7",
         "completion_per_token": "0.000001",
         "prompt_per_1m": 0.3,
         "completion_per_1m": 1.0
@@ -19711,8 +19874,8 @@
       "description": "Qwen3 Coder Flash is Alibaba's fast and cost efficient version of their proprietary Qwen3 Coder Plus. It is a powerful coding agent model specializing in autonomous programming via tool calling...",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.000000195",
-        "completion_per_token": "0.000000975",
+        "prompt_per_token": "1.95E-7",
+        "completion_per_token": "9.75E-7",
         "prompt_per_1m": 0.195,
         "completion_per_1m": 0.975
       },
@@ -19758,8 +19921,8 @@
       "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and only 3B activated per...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000012",
-        "completion_per_token": "0.0000008",
+        "prompt_per_token": "1.2E-7",
+        "completion_per_token": "8E-7",
         "prompt_per_1m": 0.12,
         "completion_per_1m": 0.8
       },
@@ -19808,9 +19971,9 @@
       "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000009",
+        "prompt_per_token": "1E-7",
         "completion_per_token": "0.0000011",
-        "prompt_per_1m": 0.09,
+        "prompt_per_1m": 0.1,
         "completion_per_1m": 1.1
       },
       "architecture": {
@@ -19914,7 +20077,7 @@
       "description": "Qwen3-VL-235B-A22B Instruct is an open-weight multimodal model that unifies strong text generation with visual understanding across images and video. The Instruct model targets general vision-language use (VQA, document parsing, chart/table...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000021",
+        "prompt_per_token": "2.1E-7",
         "completion_per_token": "0.0000019",
         "prompt_per_1m": 0.21,
         "completion_per_1m": 1.9
@@ -19966,8 +20129,8 @@
       "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000015",
-        "completion_per_token": "0.0000006",
+        "prompt_per_token": "1.5E-7",
+        "completion_per_token": "6E-7",
         "prompt_per_1m": 0.15,
         "completion_per_1m": 0.6
       },
@@ -20067,8 +20230,8 @@
       "description": "Qwen3-VL-8B-Instruct is a multimodal vision-language model from the Qwen3-VL series, built for high-fidelity understanding and reasoning across text, images, and video. It features improved multimodal fusion with Interleaved-MRoPE for long-horizon...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000025",
-        "completion_per_token": "0.00000075",
+        "prompt_per_token": "2.5E-7",
+        "completion_per_token": "7.5E-7",
         "prompt_per_1m": 0.25,
         "completion_per_1m": 0.75
       },
@@ -20118,7 +20281,7 @@
       "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000005",
+        "prompt_per_token": "5E-7",
         "completion_per_token": "0.0000036",
         "prompt_per_1m": 0.5,
         "completion_per_1m": 3.6
@@ -20176,7 +20339,7 @@
       "description": "The Qwen3.5 native vision-language series Plus models are built on a hybrid architecture that integrates linear attention mechanisms with sparse mixture-of-experts models, achieving higher inference efficiency. In a variety of...",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.00000026",
+        "prompt_per_token": "2.6E-7",
         "completion_per_token": "0.00000156",
         "prompt_per_1m": 0.26,
         "completion_per_1m": 1.56
@@ -20231,7 +20394,7 @@
       "description": "Qwen3.5 Plus (April 2026) is a large-scale multimodal language model from Alibaba. It accepts text, image, and video input and produces text output, with a 1M token context window. This...",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.0000003",
+        "prompt_per_token": "3E-7",
         "completion_per_token": "0.0000018",
         "prompt_per_1m": 0.3,
         "completion_per_1m": 1.8
@@ -20286,7 +20449,7 @@
       "description": "The Qwen3.5 122B-A10B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. In terms of...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000026",
+        "prompt_per_token": "2.6E-7",
         "completion_per_token": "0.00000208",
         "prompt_per_1m": 0.26,
         "completion_per_1m": 2.08
@@ -20344,7 +20507,7 @@
       "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000026",
+        "prompt_per_token": "2.6E-7",
         "completion_per_token": "0.0000026",
         "prompt_per_1m": 0.26,
         "completion_per_1m": 2.6
@@ -20402,7 +20565,7 @@
       "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000014",
+        "prompt_per_token": "1.4E-7",
         "completion_per_token": "0.000001",
         "prompt_per_1m": 0.14,
         "completion_per_1m": 1.0
@@ -20460,10 +20623,10 @@
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000017",
-        "completion_per_token": "0.00000025",
-        "prompt_per_1m": 0.17,
-        "completion_per_1m": 0.25
+        "prompt_per_token": "8.3E-8",
+        "completion_per_token": "1.22E-7",
+        "prompt_per_1m": 0.083,
+        "completion_per_1m": 0.122
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -20519,8 +20682,8 @@
       "description": "The Qwen3.5 native vision-language Flash models are built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. Compared to the...",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.000000065",
-        "completion_per_token": "0.00000026",
+        "prompt_per_token": "6.5E-8",
+        "completion_per_token": "2.6E-7",
         "prompt_per_1m": 0.065,
         "completion_per_1m": 0.26
       },
@@ -20572,10 +20735,10 @@
       "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000045",
-        "completion_per_token": "0.0000027",
-        "prompt_per_1m": 0.45,
-        "completion_per_1m": 2.7
+        "prompt_per_token": "2.5E-7",
+        "completion_per_token": "0.00000243",
+        "prompt_per_1m": 0.25,
+        "completion_per_1m": 2.43
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -20631,10 +20794,10 @@
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000009",
-        "prompt_per_1m": 0.1,
-        "completion_per_1m": 0.9
+        "prompt_per_token": "1.17E-7",
+        "completion_per_token": "8.78E-7",
+        "prompt_per_1m": 0.117,
+        "completion_per_1m": 0.878
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -20690,7 +20853,7 @@
       "description": "Qwen3.6 Flash is a fast, efficient language model from Alibaba's Qwen 3.6 series. It supports text, image, and video input with a 1M token context window. Tiered pricing kicks in...",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.0000001875",
+        "prompt_per_token": "1.875E-7",
         "completion_per_token": "0.000001125",
         "prompt_per_1m": 0.1875,
         "completion_per_1m": 1.125
@@ -20745,7 +20908,7 @@
       "description": "Qwen 3.6 Plus builds on a hybrid architecture that combines efficient linear attention with sparse mixture-of-experts routing, enabling strong scalability and high-performance inference. Compared to the 3.5 series, it delivers...",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.000000325",
+        "prompt_per_token": "3.25E-7",
         "completion_per_token": "0.00000195",
         "prompt_per_1m": 0.325,
         "completion_per_1m": 1.95
@@ -20800,8 +20963,8 @@
       "description": "Qwen3.7 Flash is a vision-language reasoning model from Alibaba. It is suited for multimodal agents, visual coding, search, and computer interaction, with strengths in object recognition, spatial understanding, and real-world...",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.00000003",
-        "completion_per_token": "0.00000013",
+        "prompt_per_token": "3E-8",
+        "completion_per_token": "1.3E-7",
         "prompt_per_1m": 0.03,
         "completion_per_1m": 0.13
       },
@@ -20907,7 +21070,7 @@
       "description": "Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities with a comprehensive upgrade to its...",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.00000032",
+        "prompt_per_token": "3.2E-7",
         "completion_per_token": "0.00000128",
         "prompt_per_1m": 0.32,
         "completion_per_1m": 1.28
@@ -20962,8 +21125,8 @@
       "description": "Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities with a comprehensive upgrade to its...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000023",
-        "completion_per_token": "0.00000092",
+        "prompt_per_token": "2.3E-7",
+        "completion_per_token": "9.2E-7",
         "prompt_per_1m": 0.23,
         "completion_per_1m": 0.92
       },
@@ -21081,10 +21244,10 @@
       "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
       "context_length": 1024000,
       "pricing": {
-        "prompt_per_token": "3.5E-8",
-        "completion_per_token": "0.0000015",
-        "prompt_per_1m": 0.035,
-        "completion_per_1m": 1.5
+        "prompt_per_token": "6E-8",
+        "completion_per_token": "0.00000196",
+        "prompt_per_1m": 0.06,
+        "completion_per_1m": 1.96
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -21149,8 +21312,8 @@
       "description": "Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and long-video analysis.",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.00000015",
-        "completion_per_token": "0.00000047",
+        "prompt_per_token": "1.5E-7",
+        "completion_per_token": "4.7E-7",
         "prompt_per_1m": 0.15,
         "completion_per_1m": 0.47
       },
@@ -21336,8 +21499,8 @@
       "description": "Qwen3.8 Omni Flash is an omni-modal reasoning model from Alibaba, the first Qwen model built around agentic capabilities with native audio-video understanding. It is suited for audio-video analysis and summarization,...",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.00000015",
-        "completion_per_token": "0.00000047",
+        "prompt_per_token": "1.5E-7",
+        "completion_per_token": "4.7E-7",
         "prompt_per_1m": 0.15,
         "completion_per_1m": 0.47
       },
@@ -21375,6 +21538,72 @@
         "mandatory": false,
         "default_enabled": true,
         "supports_max_tokens": true
+      }
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "created": 1796350868,
+      "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 65536,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "Qwen: Qwen4 35B A3B",
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+      "context_length": 1048576,
+      "provider_slug": "qwen",
+      "pricing": {
+        "prompt_per_token": "6E-8",
+        "completion_per_token": "3.6E-7",
+        "prompt_per_1m": 0.06,
+        "completion_per_1m": 0.36
+      },
+      "architecture": {
+        "modality": "text+image+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "xhigh",
+          "high",
+          "low",
+          "none"
+        ],
+        "default_effort": "high"
       }
     },
     {
@@ -21485,6 +21714,52 @@
       }
     },
     {
+      "id": "recursive/flint-v1.1:free",
+      "created": 1796248465,
+      "canonical_slug": "recursive/flint-v1.1-20261202",
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 235929,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "Recursive: Flint 1.1 (free)",
+      "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
+      "context_length": 262144,
+      "provider_slug": "recursive",
+      "pricing": {
+        "prompt_per_token": "0",
+        "completion_per_token": "0",
+        "prompt_per_1m": 0.0,
+        "completion_per_1m": 0.0
+      },
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
+        "temperature",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": true
+      }
+    },
+    {
       "provider_slug": "reflection",
       "usage_rank": null,
       "usage_tokens_7d": 0,
@@ -21501,9 +21776,9 @@
       "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000025",
+        "prompt_per_token": "3E-7",
         "completion_per_token": "0.000001",
-        "prompt_per_1m": 0.25,
+        "prompt_per_1m": 0.3,
         "completion_per_1m": 1.0
       },
       "architecture": {
@@ -21566,8 +21841,8 @@
       "description": "Reka Edge is an extremely efficient 7B multimodal vision-language model that accepts image/video+text inputs and generates text outputs. This model is optimized specifically to deliver industry-leading performance in image understanding,...",
       "context_length": 16384,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000001",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "1E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.1
       },
@@ -21618,8 +21893,8 @@
       "description": "Reka Flash 3 is a general-purpose, instruction-tuned large language model with 21 billion parameters, developed by Reka. It excels at general chat, coding tasks, instruction-following, and function calling. Featuring a...",
       "context_length": 65536,
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000002",
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "2E-7",
         "prompt_per_1m": 0.1,
         "completion_per_1m": 0.2
       },
@@ -21668,7 +21943,7 @@
       "description": "Relace Apply 3 is a specialized code-patching LLM that merges AI-suggested edits straight into your source files. It can apply updates from GPT-4o, Claude, and others into your files at...",
       "context_length": 256000,
       "pricing": {
-        "prompt_per_token": "0.00000085",
+        "prompt_per_token": "8.5E-7",
         "completion_per_token": "0.00000125",
         "prompt_per_1m": 0.85,
         "completion_per_1m": 1.25
@@ -21795,10 +22070,10 @@
       "context_length": 1048576,
       "provider_slug": "ricursiveai",
       "pricing": {
-        "prompt_per_token": "0.0000001",
-        "completion_per_token": "0.0000003",
-        "prompt_per_1m": 0.1,
-        "completion_per_1m": 0.3
+        "prompt_per_token": "2E-7",
+        "completion_per_token": "6E-7",
+        "prompt_per_1m": 0.2,
+        "completion_per_1m": 0.6
       },
       "architecture": {
         "modality": "text->text",
@@ -22010,10 +22285,10 @@
       "description": "Sakana Namazu is a Japanese-specialized reasoning model from Sakana AI, based on Kimi K2.6 with additional training for Japanese language and business contexts. It is suited for Japanese instruction following,...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.00000095",
-        "completion_per_token": "0.000004",
-        "prompt_per_1m": 0.95,
-        "completion_per_1m": 4.0
+        "prompt_per_token": "0.0000019",
+        "completion_per_token": "0.000006",
+        "prompt_per_1m": 1.9,
+        "completion_per_1m": 6.0
       },
       "architecture": {
         "modality": "text+image+file->text",
@@ -22062,8 +22337,8 @@
       "description": "Lunaris 8B is a versatile generalist and roleplaying model based on Llama 3. It's a strategic merge of multiple models, designed to balance creativity with improved logic and general knowledge....",
       "context_length": 8192,
       "pricing": {
-        "prompt_per_token": "0.00000004",
-        "completion_per_token": "0.00000005",
+        "prompt_per_token": "4E-8",
+        "completion_per_token": "5E-8",
         "prompt_per_1m": 0.04,
         "completion_per_1m": 0.05
       },
@@ -22157,7 +22432,7 @@
       "description": "Extract is a description-driven entity extraction model from ScaleDown. Instead of a fixed set of entity types, callers describe the fields they want in plain English through `provider.options.scaledown.entities`, and the...",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.00000004",
+        "prompt_per_token": "4E-8",
         "completion_per_token": "0",
         "prompt_per_1m": 0.04,
         "completion_per_1m": 0.0
@@ -22194,7 +22469,7 @@
       "description": "Summarize is an abstractive summarization model from ScaleDown. It condenses long text and documents into a fluent, faithful rewrite rather than lifting sentences from the source, and is suited for...",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "0.00000004",
+        "prompt_per_token": "4E-8",
         "completion_per_token": "0",
         "prompt_per_1m": 0.04,
         "completion_per_1m": 0.0
@@ -22739,7 +23014,7 @@
       "description": "Step 3.7 Flash is StepFun's latest high-efficiency multimodal Mixture-of-Experts model. It pairs a 196B-parameter language backbone with a vision encoder for native image and video understanding, activating roughly 11B parameters...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.0000002",
+        "prompt_per_token": "2E-7",
         "completion_per_token": "0.00000115",
         "prompt_per_1m": 0.2,
         "completion_per_1m": 1.15
@@ -22912,8 +23187,8 @@
       "description": "Hy-MT2-1.8B is a compact 1.8B-parameter translation model from Tencent. It supports 33 language pairs and five Chinese dialect and minority-language pairs, with workflows for structured, delimiter-based, contextual, glossary-based, and style-guided...",
       "context_length": 8192,
       "pricing": {
-        "prompt_per_token": "0.000000044",
-        "completion_per_token": "0.000000177",
+        "prompt_per_token": "4.4E-8",
+        "completion_per_token": "1.77E-7",
         "prompt_per_1m": 0.044,
         "completion_per_1m": 0.177
       },
@@ -22950,8 +23225,8 @@
       "description": "Hy-MT2-30B-A3B is Tencent's flagship translation model in the Hy-MT2 family. It supports 33 language pairs and five Chinese dialect and minority-language pairs, with workflows for structured, delimiter-based, contextual, glossary-based, and...",
       "context_length": 8192,
       "pricing": {
-        "prompt_per_token": "0.000000074",
-        "completion_per_token": "0.000000295",
+        "prompt_per_token": "7.4E-8",
+        "completion_per_token": "2.95E-7",
         "prompt_per_1m": 0.074,
         "completion_per_1m": 0.295
       },
@@ -22990,8 +23265,8 @@
       "description": "Hy-MT2-7B is a 7B-parameter translation model from Tencent. It supports 33 language pairs and five Chinese dialect and minority-language pairs, with workflows for structured, delimiter-based, contextual, glossary-based, and style-guided translation.",
       "context_length": 8192,
       "pricing": {
-        "prompt_per_token": "0.000000074",
-        "completion_per_token": "0.000000295",
+        "prompt_per_token": "7.4E-8",
+        "completion_per_token": "2.95E-7",
         "prompt_per_1m": 0.074,
         "completion_per_1m": 0.295
       },
@@ -23030,10 +23305,10 @@
       "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "0.000000132",
-        "completion_per_token": "0.000000528",
-        "prompt_per_1m": 0.132,
-        "completion_per_1m": 0.528
+        "prompt_per_token": "8.25E-8",
+        "completion_per_token": "3.3E-7",
+        "prompt_per_1m": 0.0825,
+        "completion_per_1m": 0.33
       },
       "architecture": {
         "modality": "text->text",
@@ -23144,10 +23419,10 @@
       "context_length": 1048576,
       "provider_slug": "tencent",
       "pricing": {
-        "prompt_per_token": "0.000000035",
-        "completion_per_token": "0.0000001405",
-        "prompt_per_1m": 0.035,
-        "completion_per_1m": 0.1405
+        "prompt_per_token": "7E-8",
+        "completion_per_token": "2.81E-7",
+        "prompt_per_1m": 0.07,
+        "completion_per_1m": 0.281
       },
       "architecture": {
         "modality": "text+image->text",
@@ -23193,7 +23468,7 @@
       "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000000834",
+        "prompt_per_token": "8.34E-7",
         "completion_per_token": "0.000002501",
         "prompt_per_1m": 0.834,
         "completion_per_1m": 2.501
@@ -23259,8 +23534,8 @@
       "description": "Uncensored and creative writing model based on Mistral Small 3.2 24B with good recall, prompt adherence, and intelligence.",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.0000003",
-        "completion_per_token": "0.0000005",
+        "prompt_per_token": "3E-7",
+        "completion_per_token": "5E-7",
         "prompt_per_1m": 0.3,
         "completion_per_1m": 0.5
       },
@@ -23307,8 +23582,8 @@
       "description": "Skyfall 36B v2 is an enhanced iteration of Mistral Small 2501, specifically fine-tuned for improved creativity, nuanced writing, role-playing, and coherent storytelling.",
       "context_length": 32768,
       "pricing": {
-        "prompt_per_token": "0.00000055",
-        "completion_per_token": "0.0000008",
+        "prompt_per_token": "5.5E-7",
+        "completion_per_token": "8E-7",
         "prompt_per_1m": 0.55,
         "completion_per_1m": 0.8
       },
@@ -23355,8 +23630,8 @@
       "description": "UnslopNemo v4.1 is the latest addition from the creator of Rocinante, designed for adventure writing and role-play scenarios.",
       "context_length": 1024000,
       "pricing": {
-        "prompt_per_token": "0.0000004",
-        "completion_per_token": "0.0000004",
+        "prompt_per_token": "4E-7",
+        "completion_per_token": "4E-7",
         "prompt_per_1m": 0.4,
         "completion_per_1m": 0.4
       },
@@ -23524,10 +23799,10 @@
       "context_length": 1048576,
       "provider_slug": "thinkingmachines",
       "pricing": {
-        "prompt_per_token": "0.000000075",
-        "completion_per_token": "0.0000003",
-        "prompt_per_1m": 0.075,
-        "completion_per_1m": 0.3
+        "prompt_per_token": "2.475E-8",
+        "completion_per_token": "9.9E-8",
+        "prompt_per_1m": 0.02475,
+        "completion_per_1m": 0.099
       },
       "architecture": {
         "modality": "text+image->text",
@@ -23590,10 +23865,10 @@
       "context_length": 1048576,
       "provider_slug": "thinkingmachines",
       "pricing": {
-        "prompt_per_token": "0.0000003",
-        "completion_per_token": "0.000001",
-        "prompt_per_1m": 0.3,
-        "completion_per_1m": 1.0
+        "prompt_per_token": "1.5E-7",
+        "completion_per_token": "5E-7",
+        "prompt_per_1m": 0.15,
+        "completion_per_1m": 0.5
       },
       "architecture": {
         "modality": "text+image->text",
@@ -23657,7 +23932,7 @@
       "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
       "context_length": 524288,
       "pricing": {
-        "prompt_per_token": "0.00000045",
+        "prompt_per_token": "4.5E-7",
         "completion_per_token": "0.0000012",
         "prompt_per_1m": 0.45,
         "completion_per_1m": 1.2
@@ -23766,6 +24041,59 @@
       }
     },
     {
+      "id": "stealth/tinsel-alpha",
+      "created": 1796352012,
+      "canonical_slug": "stealth/tinsel-alpha",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "Tinsel Alpha",
+      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "context_length": 1048576,
+      "provider_slug": "stealth",
+      "pricing": {
+        "prompt_per_token": "0",
+        "completion_per_token": "0",
+        "prompt_per_1m": 0.0,
+        "completion_per_1m": 0.0
+      },
+      "architecture": {
+        "modality": "text+image+file+audio+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video",
+          "file",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "max"
+        ],
+        "default_effort": "max"
+      }
+    },
+    {
       "provider_slug": "upstage",
       "usage_rank": 26,
       "usage_tokens_7d": 1027553477670,
@@ -23786,6 +24114,65 @@
         "completion_per_token": "0.0000002",
         "prompt_per_1m": 0.05,
         "completion_per_1m": 0.2
+      },
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": false,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal",
+          "none"
+        ],
+        "default_effort": "medium"
+      }
+    },
+    {
+      "id": "upstage/solar-mini-4-5",
+      "created": 1795562304,
+      "canonical_slug": "upstage/solar-mini-4-5-20261125",
+      "top_provider": {
+        "context_length": 524288,
+        "max_completion_tokens": 131072,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "Upstage: Solar Mini 4.5",
+      "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step...",
+      "context_length": 524288,
+      "provider_slug": "upstage",
+      "pricing": {
+        "prompt_per_token": "1E-8",
+        "completion_per_token": "4E-8",
+        "prompt_per_1m": 0.01,
+        "completion_per_1m": 0.04
       },
       "architecture": {
         "modality": "text->text",
@@ -23903,8 +24290,8 @@
       "description": "Solar Pro 4 is Upstage's cost-efficient large language model, featuring a 524K context window. It is built for long-horizon tasks and agentic workflows, with strong capabilities in office productivity, document-intensive...",
       "context_length": 524288,
       "pricing": {
-        "prompt_per_token": "0.00000015",
-        "completion_per_token": "0.0000006",
+        "prompt_per_token": "1.5E-7",
+        "completion_per_token": "6E-7",
         "prompt_per_1m": 0.15,
         "completion_per_1m": 0.6
       },
@@ -23964,8 +24351,8 @@
       "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving...",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "0.0000002",
-        "completion_per_token": "0.0000009",
+        "prompt_per_token": "2E-7",
+        "completion_per_token": "9E-7",
         "prompt_per_1m": 0.2,
         "completion_per_1m": 0.9
       },
@@ -24006,7 +24393,7 @@
       "description": "Palmyra X5 is Writer's most advanced model, purpose-built for building and scaling AI agents across the enterprise. It delivers industry-leading speed and efficiency on context windows up to 1 million...",
       "context_length": 1040000,
       "pricing": {
-        "prompt_per_token": "0.0000006",
+        "prompt_per_token": "6E-7",
         "completion_per_token": "0.000006",
         "prompt_per_1m": 0.6,
         "completion_per_1m": 6.0
@@ -24208,8 +24595,8 @@
       "description": "MiMo-V2.6-Flash is an open-source foundation model developed by Xiaomi. Built on a Mixture-of-Experts architecture with 309B total parameters and 15B activated per token, it employs a hybrid attention mechanism for...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.00000014",
-        "completion_per_token": "0.00000028",
+        "prompt_per_token": "1.4E-7",
+        "completion_per_token": "2.8E-7",
         "prompt_per_1m": 0.14,
         "completion_per_1m": 0.28
       },
@@ -24252,6 +24639,58 @@
       }
     },
     {
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "created": 1795456634,
+      "canonical_slug": "xiaomi/mimo-v2.6-flash-mopd-20260927",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 32768,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+      "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
+      "context_length": 1048576,
+      "provider_slug": "xiaomi",
+      "pricing": {
+        "prompt_per_token": "5E-7",
+        "completion_per_token": "0.000001",
+        "prompt_per_1m": 0.5,
+        "completion_per_1m": 1.0
+      },
+      "architecture": {
+        "modality": "text+image+audio+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "seed",
+        "stop",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": false
+      }
+    },
+    {
       "provider_slug": "xiaomi",
       "usage_rank": 22,
       "usage_tokens_7d": 1657461104664,
@@ -24268,8 +24707,8 @@
       "description": "MiMo-V2.6-Pro is the flagship foundation model developed by Xiaomi. Built at a scale of over 1T parameters, it is designed to push the ceiling of capability for the most demanding...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.000000435",
-        "completion_per_token": "0.00000087",
+        "prompt_per_token": "4.35E-7",
+        "completion_per_token": "8.7E-7",
         "prompt_per_1m": 0.435,
         "completion_per_1m": 0.87
       },
@@ -24431,7 +24870,7 @@
       "description": "GLM-4.5 is our latest flagship foundation model, purpose-built for agent-based applications. It leverages a Mixture-of-Experts (MoE) architecture and supports a context length of up to 128k tokens. GLM-4.5 delivers significantly...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.0000006",
+        "prompt_per_token": "6E-7",
         "completion_per_token": "0.0000022",
         "prompt_per_1m": 0.6,
         "completion_per_1m": 2.2
@@ -24477,10 +24916,10 @@
       "description": "GLM-4.5-Air is the lightweight variant of our latest flagship model family, also purpose-built for agent-centric applications. Like GLM-4.5, it adopts the Mixture-of-Experts (MoE) architecture but with a more compact parameter...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.00000013",
-        "completion_per_token": "0.00000085",
-        "prompt_per_1m": 0.13,
-        "completion_per_1m": 0.85
+        "prompt_per_token": "2E-7",
+        "completion_per_token": "0.0000011",
+        "prompt_per_1m": 0.2,
+        "completion_per_1m": 1.1
       },
       "architecture": {
         "modality": "text->text",
@@ -24527,7 +24966,7 @@
       "description": "GLM-4.5V is a vision-language foundation model for multimodal agent applications. Built on a Mixture-of-Experts (MoE) architecture with 106B parameters and 12B activated parameters, it achieves state-of-the-art results in video understanding,...",
       "context_length": 65536,
       "pricing": {
-        "prompt_per_token": "0.0000006",
+        "prompt_per_token": "6E-7",
         "completion_per_token": "0.0000018",
         "prompt_per_1m": 0.6,
         "completion_per_1m": 1.8
@@ -24579,7 +25018,7 @@
       "description": "Compared with GLM-4.5, this generation brings several key improvements: Longer context window: The context window has been expanded from 128K to 200K tokens, enabling the model to handle more complex...",
       "context_length": 204800,
       "pricing": {
-        "prompt_per_token": "0.0000005",
+        "prompt_per_token": "5E-7",
         "completion_per_token": "0.000002",
         "prompt_per_1m": 0.5,
         "completion_per_1m": 2.0
@@ -24633,8 +25072,8 @@
       "description": "GLM-4.6V is a large multimodal model designed for high-fidelity visual understanding and long-context reasoning across images, documents, and mixed media. It supports up to 128K tokens, processes complex page layouts...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "0.0000003",
-        "completion_per_token": "0.0000009",
+        "prompt_per_token": "3E-7",
+        "completion_per_token": "9E-7",
         "prompt_per_1m": 0.3,
         "completion_per_1m": 0.9
       },
@@ -24686,10 +25125,10 @@
       "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
       "context_length": 204800,
       "pricing": {
-        "prompt_per_token": "0.0000006",
-        "completion_per_token": "0.0000022",
-        "prompt_per_1m": 0.6,
-        "completion_per_1m": 2.2
+        "prompt_per_token": "4E-7",
+        "completion_per_token": "0.00000175",
+        "prompt_per_1m": 0.4,
+        "completion_per_1m": 1.75
       },
       "architecture": {
         "modality": "text->text",
@@ -24742,8 +25181,8 @@
       "description": "As a 30B-class SOTA model, GLM-4.7-Flash offers a new option that balances performance and efficiency. It is further optimized for agentic coding use cases, strengthening coding capabilities, long-horizon task planning,...",
       "context_length": 200000,
       "pricing": {
-        "prompt_per_token": "0.0000000605",
-        "completion_per_token": "0.0000004",
+        "prompt_per_token": "6.05E-8",
+        "completion_per_token": "4E-7",
         "prompt_per_1m": 0.0605,
         "completion_per_1m": 0.4
       },
@@ -24901,10 +25340,10 @@
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "context_length": 204800,
       "pricing": {
-        "prompt_per_token": "0.0000014",
-        "completion_per_token": "0.0000044",
-        "prompt_per_1m": 1.4,
-        "completion_per_1m": 4.4
+        "prompt_per_token": "8.498E-7",
+        "completion_per_token": "0.0000026708",
+        "prompt_per_1m": 0.8498,
+        "completion_per_1m": 2.6708
       },
       "architecture": {
         "modality": "text->text",
@@ -24958,10 +25397,10 @@
       "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.000000006",
-        "completion_per_token": "0.0000068",
-        "prompt_per_1m": 0.006,
-        "completion_per_1m": 6.8
+        "prompt_per_token": "7E-9",
+        "completion_per_token": "0.0000058",
+        "prompt_per_1m": 0.007,
+        "completion_per_1m": 5.8
       },
       "architecture": {
         "modality": "text->text",
@@ -25023,10 +25462,10 @@
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000008",
-        "completion_per_token": "0.0000036",
-        "prompt_per_1m": 0.08,
-        "completion_per_1m": 3.6
+        "prompt_per_token": "6.97E-8",
+        "completion_per_token": "0.0000014",
+        "prompt_per_1m": 0.0697,
+        "completion_per_1m": 1.4
       },
       "architecture": {
         "modality": "text->text",
@@ -25088,10 +25527,10 @@
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000045",
-        "completion_per_token": "0.000002",
-        "prompt_per_1m": 0.45,
-        "completion_per_1m": 2.0
+        "prompt_per_token": "2.8E-7",
+        "completion_per_token": "0.000001249",
+        "prompt_per_1m": 0.28,
+        "completion_per_1m": 1.249
       },
       "architecture": {
         "modality": "text->text",
@@ -25150,10 +25589,10 @@
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.0000000285",
-        "completion_per_token": "0.0000000923",
-        "prompt_per_1m": 0.0285,
-        "completion_per_1m": 0.0923
+        "prompt_per_token": "3.99E-8",
+        "completion_per_token": "7.84E-8",
+        "prompt_per_1m": 0.0399,
+        "completion_per_1m": 0.0784
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -25217,10 +25656,10 @@
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000005",
-        "completion_per_token": "0.00000018",
-        "prompt_per_1m": 0.05,
-        "completion_per_1m": 0.18
+        "prompt_per_token": "2.3E-8",
+        "completion_per_token": "6.8E-8",
+        "prompt_per_1m": 0.023,
+        "completion_per_1m": 0.068
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -25283,7 +25722,7 @@
       "description": "GLM-5.3-FlashX is the high-speed variant of Z.ai's GLM-5.3-Flash, a native multimodal model delivering inference speeds of up to 200 tokens/s. Built on the same hybrid sparse and linear attention architecture...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.00000037",
+        "prompt_per_token": "3.7E-7",
         "completion_per_token": "0.00000125",
         "prompt_per_1m": 0.37,
         "completion_per_1m": 1.25
@@ -25383,6 +25822,70 @@
       }
     },
     {
+      "id": "z-ai/glm-5.4",
+      "created": 1796186836,
+      "canonical_slug": "z-ai/glm-5.4-20261202",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "Z.ai: GLM 5.4",
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+      "context_length": 1048576,
+      "provider_slug": "z-ai",
+      "pricing": {
+        "prompt_per_token": "0.0000014",
+        "completion_per_token": "0.0000044",
+        "prompt_per_1m": 1.4,
+        "completion_per_1m": 4.4
+      },
+      "architecture": {
+        "modality": "text+image+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "max"
+      }
+    },
+    {
       "provider_slug": "z-ai",
       "usage_rank": null,
       "usage_tokens_7d": 0,
@@ -25448,10 +25951,10 @@
       "description": "This model always redirects to the latest model in the GLM Flash family.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "3.56E-8",
-        "completion_per_token": "8.15E-8",
-        "prompt_per_1m": 0.0356,
-        "completion_per_1m": 0.0815
+        "prompt_per_token": "3.99E-8",
+        "completion_per_token": "7.84E-8",
+        "prompt_per_1m": 0.0399,
+        "completion_per_1m": 0.0784
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -25515,10 +26018,10 @@
       "description": "This model always redirects to the latest GLM model from Z.ai.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.0000000699",
-        "completion_per_token": "0.0000014",
-        "prompt_per_1m": 0.0699,
-        "completion_per_1m": 1.4
+        "prompt_per_token": "0.0000012",
+        "completion_per_token": "0.000004",
+        "prompt_per_1m": 1.2,
+        "completion_per_1m": 4.0
       },
       "architecture": {
         "modality": "text->text",
