@@ -3,15 +3,23 @@
     "focus_economic": {
       "z-ai": "~z-ai/glm-flash-latest",
       "google": "google/gemini-2.5-flash-lite",
-      "mistralai": "mistralai/mistral-small-2603:batch"
+      "mistralai": "mistralai/mistral-small-2603:batch",
+      "thinkingmachines": "thinkingmachines/inkling-2-mini",
+      "tencent": "tencent/hy4-flash",
+      "xiaomi": "xiaomi/mimo-v2.6-flash"
     },
     "focus_high": {
       "openai": "openai/gpt-6.1-sol",
-      "moonshotai": "moonshotai/kimi-k3.1-pro"
+      "moonshotai": "moonshotai/kimi-k3.1-pro",
+      "google": "google/gemini-4-argon",
+      "qwen": "qwen/qwen3.8-max-prime",
+      "minimax": "minimax/minimax-m3"
     },
     "focus_medium": {
       "moonshotai": "moonshotai/kimi-k3",
-      "openai": "openai/gpt-6.1-terra"
+      "openai": "openai/gpt-6.1-terra",
+      "qwen": "qwen/qwen3.8-27b",
+      "z-ai": "z-ai/glm-5.3"
     }
   },
   "shortlist_excluded": {
