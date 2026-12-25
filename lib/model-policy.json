@@ -6,7 +6,8 @@
       "mistralai": "mistralai/mistral-small-2603:batch",
       "thinkingmachines": "thinkingmachines/inkling-2-mini",
       "tencent": "tencent/hy4-flash",
-      "xiaomi": "xiaomi/mimo-v2.6-flash"
+      "xiaomi": "xiaomi/mimo-v2.6-flash",
+      "deepseek": "deepseek/deepseek-v4.1-flash-1214"
     },
     "focus_high": {
       "openai": "openai/gpt-6.1-sol",
