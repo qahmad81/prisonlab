@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07 21:02:13 UTC",
-  "count": 482,
+  "updated_at": "2026-12-25 13:26:03 UTC",
+  "count": 490,
   "models": [
     {
       "provider_slug": "aion-labs",
@@ -503,7 +503,8 @@
         "tools",
         "top_k",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "amazon",
@@ -659,7 +660,8 @@
           "low"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -774,7 +776,8 @@
           "low"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -933,7 +936,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -1050,7 +1054,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -1205,7 +1210,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -1305,7 +1311,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -1429,7 +1436,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -1548,7 +1556,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -1667,7 +1676,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -1786,7 +1796,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -1901,7 +1912,8 @@
           "low"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -2060,7 +2072,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -2180,7 +2193,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -2299,7 +2313,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -2414,7 +2429,8 @@
           "low"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "anthropic",
@@ -2619,7 +2635,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "bytedance-seed",
@@ -2669,7 +2686,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "bytedance-seed",
@@ -2777,7 +2795,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "bytedance-seed",
@@ -3223,7 +3242,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "deepseek",
@@ -3242,10 +3262,10 @@
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "2E-8",
-        "completion_per_token": "2E-7",
-        "prompt_per_1m": 0.02,
-        "completion_per_1m": 0.2
+        "prompt_per_token": "1.3E-8",
+        "completion_per_token": "2.1E-7",
+        "prompt_per_1m": 0.013,
+        "completion_per_1m": 0.21
       },
       "architecture": {
         "modality": "text+image->text",
@@ -3310,10 +3330,10 @@
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "1.259E-7",
-        "completion_per_token": "0.0000044",
-        "prompt_per_1m": 0.1259,
-        "completion_per_1m": 4.4
+        "prompt_per_token": "0.00000132",
+        "completion_per_token": "0.00000396",
+        "prompt_per_1m": 1.32,
+        "completion_per_1m": 3.96
       },
       "architecture": {
         "modality": "text->text",
@@ -3374,10 +3394,10 @@
       "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
       "context_length": 163840,
       "pricing": {
-        "prompt_per_token": "3.2E-7",
-        "completion_per_token": "8.9E-7",
-        "prompt_per_1m": 0.32,
-        "completion_per_1m": 0.89
+        "prompt_per_token": "2.574E-7",
+        "completion_per_token": "0.0000010287",
+        "prompt_per_1m": 0.2574,
+        "completion_per_1m": 1.0287
       },
       "architecture": {
         "modality": "text->text",
@@ -3573,10 +3593,10 @@
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
       "context_length": 163840,
       "pricing": {
-        "prompt_per_token": "2.8E-7",
-        "completion_per_token": "4.2E-7",
-        "prompt_per_1m": 0.28,
-        "completion_per_1m": 0.42
+        "prompt_per_token": "2.6E-7",
+        "completion_per_token": "3.8E-7",
+        "prompt_per_1m": 0.26,
+        "completion_per_1m": 0.38
       },
       "architecture": {
         "modality": "text->text",
@@ -3810,10 +3830,10 @@
       "description": "This model always redirects to the latest model in the DeepSeek V4 Flash family.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "4.58E-8",
-        "completion_per_token": "2.7E-7",
-        "prompt_per_1m": 0.0458,
-        "completion_per_1m": 0.27
+        "prompt_per_token": "6E-8",
+        "completion_per_token": "1.8E-7",
+        "prompt_per_1m": 0.06,
+        "completion_per_1m": 0.18
       },
       "architecture": {
         "modality": "text->text",
@@ -3943,10 +3963,10 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "6.5586E-7",
-        "completion_per_token": "0.0000015639",
-        "prompt_per_1m": 0.65586,
-        "completion_per_1m": 1.5639
+        "prompt_per_token": "8.9E-7",
+        "completion_per_token": "0.0000015069",
+        "prompt_per_1m": 0.89,
+        "completion_per_1m": 1.5069
       },
       "architecture": {
         "modality": "text->text",
@@ -4007,10 +4027,10 @@
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "1.259E-7",
-        "completion_per_token": "0.0000044",
-        "prompt_per_1m": 0.1259,
-        "completion_per_1m": 4.4
+        "prompt_per_token": "0.00000132",
+        "completion_per_token": "0.00000396",
+        "prompt_per_1m": 1.32,
+        "completion_per_1m": 3.96
       },
       "architecture": {
         "modality": "text->text",
@@ -4071,10 +4091,10 @@
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "5.03E-8",
-        "completion_per_token": "4.8E-7",
-        "prompt_per_1m": 0.0503,
-        "completion_per_1m": 0.48
+        "prompt_per_token": "1.3E-7",
+        "completion_per_token": "5.9E-7",
+        "prompt_per_1m": 0.13,
+        "completion_per_1m": 0.59
       },
       "architecture": {
         "modality": "text+image->text",
@@ -4186,7 +4206,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "deepseek",
@@ -4205,10 +4226,10 @@
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "2E-8",
-        "completion_per_token": "2E-7",
-        "prompt_per_1m": 0.02,
-        "completion_per_1m": 0.2
+        "prompt_per_token": "9.8E-8",
+        "completion_per_token": "2.94E-7",
+        "prompt_per_1m": 0.098,
+        "completion_per_1m": 0.294
       },
       "architecture": {
         "modality": "text+image->text",
@@ -4236,6 +4257,73 @@
         "response_format",
         "seed",
         "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low",
+          "none"
+        ],
+        "default_effort": "high"
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "created": 1797250980,
+      "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 262144,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "context_length": 1048576,
+      "provider_slug": "deepseek",
+      "pricing": {
+        "prompt_per_token": "1.3E-8",
+        "completion_per_token": "2.1E-7",
+        "prompt_per_1m": 0.013,
+        "completion_per_1m": 0.21
+      },
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "strict_tool_schemas",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -4357,7 +4445,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "elorian",
@@ -4585,7 +4674,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "google",
@@ -4688,7 +4778,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "google",
@@ -4861,7 +4952,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "google",
@@ -4985,7 +5077,8 @@
           "none"
         ],
         "default_effort": "minimal"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "google",
@@ -5164,7 +5257,8 @@
           "low"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "google",
@@ -5344,7 +5438,8 @@
           "minimal"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "google",
@@ -5464,7 +5559,8 @@
           "minimal"
         ],
         "default_effort": "minimal"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "google",
@@ -5584,7 +5680,8 @@
           "minimal"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "google",
@@ -5702,7 +5799,8 @@
           "low"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "google",
@@ -5820,7 +5918,8 @@
           "low"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "google",
@@ -5938,7 +6037,8 @@
           "low"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "id": "google/gemini-4-carbon",
@@ -6169,6 +6269,65 @@
           "high",
           "medium",
           "low"
+        ],
+        "default_effort": "medium"
+      }
+    },
+    {
+      "id": "google/gemini-helium",
+      "created": 1797612338,
+      "canonical_slug": "google/gemini-helium-20261218",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 65536,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "Google: Gemini Helium",
+      "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
+      "context_length": 1048576,
+      "provider_slug": "google",
+      "pricing": {
+        "prompt_per_token": "0.0000015",
+        "completion_per_token": "0.0000075",
+        "prompt_per_1m": 1.5,
+        "completion_per_1m": 7.5
+      },
+      "architecture": {
+        "modality": "text+image+file+audio+video->text",
+        "input_modalities": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal"
         ],
         "default_effort": "medium"
       }
@@ -6445,10 +6604,10 @@
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "4.455E-8",
-        "completion_per_token": "1.6335E-7",
-        "prompt_per_1m": 0.04455,
-        "completion_per_1m": 0.16335
+        "prompt_per_token": "7.5E-8",
+        "completion_per_token": "2.25E-7",
+        "prompt_per_1m": 0.075,
+        "completion_per_1m": 0.225
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -6554,10 +6713,10 @@
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "2E-7",
-        "completion_per_token": "4E-7",
-        "prompt_per_1m": 0.2,
-        "completion_per_1m": 0.4
+        "prompt_per_token": "6.9E-8",
+        "completion_per_token": "1.15E-7",
+        "prompt_per_1m": 0.069,
+        "completion_per_1m": 0.115
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -6869,7 +7028,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "inception",
@@ -6924,7 +7084,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "id": "inception/mercury-3",
@@ -6976,7 +7137,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "inclusionai",
@@ -7032,7 +7194,8 @@
       "reasoning": {
         "mandatory": false,
         "default_enabled": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "inclusionai",
@@ -7089,7 +7252,8 @@
       "reasoning": {
         "mandatory": false,
         "default_enabled": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "inclusionai",
@@ -7108,10 +7272,10 @@
       "description": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total.",
       "context_length": 1000000,
       "pricing": {
-        "prompt_per_token": "3E-7",
-        "completion_per_token": "9E-7",
-        "prompt_per_1m": 0.3,
-        "completion_per_1m": 0.9
+        "prompt_per_token": "7.5E-8",
+        "completion_per_token": "2.25E-7",
+        "prompt_per_1m": 0.075,
+        "completion_per_1m": 0.225
       },
       "architecture": {
         "modality": "text->text",
@@ -7449,7 +7613,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "liquid",
@@ -7504,7 +7669,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "liquid",
@@ -7663,7 +7829,8 @@
         "top_k",
         "top_logprobs",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "mancer",
@@ -7712,7 +7879,8 @@
         "top_k",
         "top_logprobs",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "meituan",
@@ -7766,7 +7934,8 @@
         "mandatory": false,
         "default_enabled": true,
         "supports_max_tokens": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "meta-llama",
@@ -7834,10 +8003,10 @@
       "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
       "context_length": 131072,
       "pricing": {
-        "prompt_per_token": "5E-8",
-        "completion_per_token": "8E-8",
-        "prompt_per_1m": 0.05,
-        "completion_per_1m": 0.08
+        "prompt_per_token": "2E-8",
+        "completion_per_token": "4E-8",
+        "prompt_per_1m": 0.02,
+        "completion_per_1m": 0.04
       },
       "architecture": {
         "modality": "text->text",
@@ -7911,7 +8080,8 @@
         "temperature",
         "top_k",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "meta-llama",
@@ -8221,6 +8391,71 @@
       }
     },
     {
+      "id": "meta/muse-glimmer-1.5",
+      "created": 1797630757,
+      "canonical_slug": "meta/muse-glimmer-1.5-20261218",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "Meta: Muse Glimmer 1.5",
+      "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
+      "context_length": 1048576,
+      "provider_slug": "meta",
+      "pricing": {
+        "prompt_per_token": "3E-7",
+        "completion_per_token": "0.0000012",
+        "prompt_per_1m": 0.3,
+        "completion_per_1m": 1.2
+      },
+      "architecture": {
+        "modality": "text+image+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "xhigh",
+          "high",
+          "medium",
+          "low"
+        ],
+        "default_effort": "medium"
+      }
+    },
+    {
       "provider_slug": "meta",
       "usage_rank": null,
       "usage_tokens_7d": 0,
@@ -8461,7 +8696,8 @@
           "minimal"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "meta",
@@ -8583,7 +8819,8 @@
           "minimal"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "meta",
@@ -8810,7 +9047,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "minimax",
@@ -8854,7 +9092,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "minimax",
@@ -8891,7 +9130,8 @@
         "max_tokens",
         "temperature",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "minimax",
@@ -8936,7 +9176,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "minimax",
@@ -9119,10 +9360,10 @@
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "7.5E-8",
-        "completion_per_token": "3E-7",
-        "prompt_per_1m": 0.075,
-        "completion_per_1m": 0.3
+        "prompt_per_token": "1.5E-7",
+        "completion_per_token": "6E-7",
+        "prompt_per_1m": 0.15,
+        "completion_per_1m": 0.6
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -9259,7 +9500,8 @@
         "max_tokens",
         "temperature",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "mistralai",
@@ -9305,7 +9547,8 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "mistralai",
@@ -9351,7 +9594,8 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "mistralai",
@@ -9445,7 +9689,8 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "mistralai",
@@ -9491,7 +9736,8 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "mistralai",
@@ -9675,7 +9921,124 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
+    },
+    {
+      "id": "mistralai/mistral-5-flash",
+      "created": 1797522689,
+      "canonical_slug": "mistralai/mistral-5-flash-20261217",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 262144,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "Mistral: Mistral 5 Flash",
+      "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+      "context_length": 1048576,
+      "provider_slug": "mistralai",
+      "pricing": {
+        "prompt_per_token": "8.4E-8",
+        "completion_per_token": "2.4E-7",
+        "prompt_per_1m": 0.084,
+        "completion_per_1m": 0.24
+      },
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "high"
+      }
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "created": 1797522689,
+      "canonical_slug": "mistralai/mistral-5-nano-20261217",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 262144,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "Mistral: Mistral 5 Nano",
+      "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+      "context_length": 1048576,
+      "provider_slug": "mistralai",
+      "pricing": {
+        "prompt_per_token": "4.2E-8",
+        "completion_per_token": "1.2E-7",
+        "prompt_per_1m": 0.042,
+        "completion_per_1m": 0.12
+      },
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "high"
+      }
     },
     {
       "provider_slug": "mistralai",
@@ -9769,7 +10132,8 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "mistralai",
@@ -9876,7 +10240,8 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "mistralai",
@@ -9923,7 +10288,8 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "mistralai",
@@ -10087,7 +10453,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "mistralai",
@@ -10451,7 +10818,8 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "mistralai",
@@ -10497,7 +10865,8 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "mistralai",
@@ -10589,7 +10958,8 @@
       "reasoning": {
         "mandatory": false,
         "default_enabled": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "moondream",
@@ -10634,7 +11004,8 @@
       "reasoning": {
         "mandatory": false,
         "default_enabled": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "moonshotai",
@@ -10679,7 +11050,8 @@
         "tools",
         "top_k",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "moonshotai",
@@ -10726,7 +11098,8 @@
         "tools",
         "top_k",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "moonshotai",
@@ -10779,7 +11152,8 @@
       "reasoning": {
         "mandatory": true,
         "default_enabled": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "moonshotai",
@@ -10798,10 +11172,10 @@
       "description": "Kimi K2.5 is Moonshot AI's native multimodal model, delivering state-of-the-art visual coding capability and a self-directed agent swarm paradigm. Built on Kimi K2 with continued pretraining over approximately 15T mixed...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "5E-7",
-        "completion_per_token": "0.0000025",
-        "prompt_per_1m": 0.5,
-        "completion_per_1m": 2.5
+        "prompt_per_token": "6E-7",
+        "completion_per_token": "0.000003",
+        "prompt_per_1m": 0.6,
+        "completion_per_1m": 3.0
       },
       "architecture": {
         "modality": "text+image->text",
@@ -10856,10 +11230,10 @@
       "description": "Kimi K2.6 is Moonshot AI's next-generation multimodal model, designed for long-horizon coding, coding-driven UI/UX generation, and multi-agent orchestration. It handles complex end-to-end coding tasks across Python, Rust, and Go, and...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "9.5E-7",
-        "completion_per_token": "0.000004",
-        "prompt_per_1m": 0.95,
-        "completion_per_1m": 4.0
+        "prompt_per_token": "6.5E-7",
+        "completion_per_token": "0.00000341",
+        "prompt_per_1m": 0.65,
+        "completion_per_1m": 3.41
       },
       "architecture": {
         "modality": "text+image->text",
@@ -11089,7 +11463,8 @@
           "none"
         ],
         "default_effort": "max"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "id": "moonshotai/kimi-k3.1-pro",
@@ -11105,10 +11480,10 @@
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "2.53E-7",
-        "completion_per_token": "0.0000081",
-        "prompt_per_1m": 0.253,
-        "completion_per_1m": 8.1
+        "prompt_per_token": "3E-7",
+        "completion_per_token": "0.000008",
+        "prompt_per_1m": 0.3,
+        "completion_per_1m": 8.0
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -11165,10 +11540,10 @@
       "description": "This model always redirects to the latest model in the Kimi family.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "1.453E-7",
-        "completion_per_token": "0.0000122894",
-        "prompt_per_1m": 0.1453,
-        "completion_per_1m": 12.2894
+        "prompt_per_token": "1.92E-7",
+        "completion_per_token": "0.0000159",
+        "prompt_per_1m": 0.192,
+        "completion_per_1m": 15.9
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -11401,7 +11776,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "nex-agi",
@@ -11457,7 +11833,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "id": "nex-agi/nex-n2.6",
@@ -11511,7 +11888,8 @@
           "medium"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "nousresearch",
@@ -11558,7 +11936,8 @@
         "temperature",
         "top_k",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "nousresearch",
@@ -11604,7 +11983,8 @@
         "temperature",
         "top_k",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "nousresearch",
@@ -11654,7 +12034,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "nvidia",
@@ -11709,7 +12090,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "nvidia",
@@ -11900,10 +12282,10 @@
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "2.5E-7",
-        "completion_per_token": "0.000002",
-        "prompt_per_1m": 0.25,
-        "completion_per_1m": 2.0
+        "prompt_per_token": "3E-7",
+        "completion_per_token": "0.0000012",
+        "prompt_per_1m": 0.3,
+        "completion_per_1m": 1.2
       },
       "architecture": {
         "modality": "text->text",
@@ -12050,7 +12432,8 @@
       "reasoning": {
         "mandatory": false,
         "default_enabled": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "nvidia",
@@ -12095,7 +12478,8 @@
       "reasoning": {
         "mandatory": false,
         "default_enabled": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "nvidia",
@@ -12114,10 +12498,10 @@
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "6E-8",
-        "completion_per_token": "1.6E-7",
-        "prompt_per_1m": 0.06,
-        "completion_per_1m": 0.16
+        "prompt_per_token": "2.5E-8",
+        "completion_per_token": "1E-7",
+        "prompt_per_1m": 0.025,
+        "completion_per_1m": 0.1
       },
       "architecture": {
         "modality": "text->text",
@@ -12888,7 +13272,8 @@
         "tools",
         "top_logprobs",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -12936,7 +13321,8 @@
         "tools",
         "top_logprobs",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -13030,7 +13416,8 @@
         "tools",
         "top_logprobs",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -13129,7 +13516,8 @@
         "tools",
         "top_logprobs",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -13218,7 +13606,8 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -13307,7 +13696,8 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -13395,7 +13785,8 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -13656,7 +14047,8 @@
         "top_logprobs",
         "top_p",
         "web_search_options"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -13813,7 +14205,8 @@
         "top_logprobs",
         "top_p",
         "web_search_options"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -13926,7 +14319,8 @@
           "minimal"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -14039,7 +14433,8 @@
           "minimal"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -14152,7 +14547,8 @@
           "minimal"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -14205,7 +14601,8 @@
           "high"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -14258,7 +14655,8 @@
           "high"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -14373,7 +14771,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -14651,7 +15050,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -14804,7 +15204,8 @@
           "medium"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -15034,7 +15435,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -15151,7 +15553,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -15268,7 +15671,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -15379,7 +15783,8 @@
           "medium"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -15496,7 +15901,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -15606,7 +16012,8 @@
           "medium"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -15725,7 +16132,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -15844,7 +16252,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -15863,10 +16272,10 @@
       "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
       "context_length": 1050000,
       "pricing": {
-        "prompt_per_token": "0.000005",
-        "completion_per_token": "0.00003",
-        "prompt_per_1m": 5.0,
-        "completion_per_1m": 30.0
+        "prompt_per_token": "0.0000055",
+        "completion_per_token": "0.000033",
+        "prompt_per_1m": 5.5,
+        "completion_per_1m": 33.0
       },
       "architecture": {
         "modality": "text+image+file->text",
@@ -15963,7 +16372,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -16082,7 +16492,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -16201,7 +16612,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -16320,7 +16732,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -16437,7 +16850,8 @@
           "low"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -16554,7 +16968,8 @@
           "low"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -16673,7 +17088,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -16792,7 +17208,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -16911,7 +17328,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -17030,7 +17448,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -17147,7 +17566,8 @@
           "low"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -17264,7 +17684,8 @@
           "low"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "id": "openai/gpt-6.1-terra",
@@ -17377,7 +17798,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "id": "openai/gpt-6.1-terra-pro",
@@ -17488,7 +17910,8 @@
           "low"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "id": "openai/gpt-6.2-sol",
@@ -17670,7 +18093,8 @@
           "low"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -17794,7 +18218,8 @@
           "low"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -17935,7 +18360,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -17982,7 +18408,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -18075,7 +18502,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -18174,7 +18602,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -18269,7 +18698,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "openai",
@@ -18362,7 +18792,8 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "unbiased",
@@ -18403,7 +18834,8 @@
         "tool_choice",
         "tools",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "unbiased",
@@ -19091,6 +19523,114 @@
       "catalog_unavailable": true
     },
     {
+      "id": "prime-intellect/intellect-4",
+      "created": 1797646072,
+      "canonical_slug": "prime-intellect/intellect-4-20261218",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 131072,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "Prime Intellect: INTELLECT-4",
+      "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+      "context_length": 1048576,
+      "provider_slug": "prime-intellect",
+      "pricing": {
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "4E-7",
+        "prompt_per_1m": 0.1,
+        "completion_per_1m": 0.4
+      },
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "parallel_tool_calls",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "max"
+      }
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "created": 1797646072,
+      "canonical_slug": "prime-intellect/intellect-4-20261218",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 131072,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+      "context_length": 1048576,
+      "provider_slug": "prime-intellect",
+      "pricing": {
+        "prompt_per_token": "0",
+        "completion_per_token": "0",
+        "prompt_per_1m": 0.0,
+        "completion_per_1m": 0.0
+      },
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "parallel_tool_calls",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "max"
+      }
+    },
+    {
       "provider_slug": "prism-ml",
       "usage_rank": null,
       "usage_tokens_7d": 0,
@@ -19396,7 +19936,8 @@
         "tools",
         "top_k",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "qwen",
@@ -19600,7 +20141,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "qwen",
@@ -19781,10 +20323,10 @@
       "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "7E-8",
-        "completion_per_token": "2.8E-7",
-        "prompt_per_1m": 0.07,
-        "completion_per_1m": 0.28
+        "prompt_per_token": "1.5E-7",
+        "completion_per_token": "6E-7",
+        "prompt_per_1m": 0.15,
+        "completion_per_1m": 0.6
       },
       "architecture": {
         "modality": "text->text",
@@ -19971,9 +20513,9 @@
       "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "1E-7",
+        "prompt_per_token": "9E-8",
         "completion_per_token": "0.0000011",
-        "prompt_per_1m": 0.1,
+        "prompt_per_1m": 0.09,
         "completion_per_1m": 1.1
       },
       "architecture": {
@@ -20211,7 +20753,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "qwen",
@@ -20281,10 +20824,10 @@
       "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "5E-7",
-        "completion_per_token": "0.0000036",
-        "prompt_per_1m": 0.5,
-        "completion_per_1m": 3.6
+        "prompt_per_token": "4.5E-7",
+        "completion_per_token": "0.000003",
+        "prompt_per_1m": 0.45,
+        "completion_per_1m": 3.0
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -20623,10 +21166,10 @@
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "8.3E-8",
-        "completion_per_token": "1.22E-7",
-        "prompt_per_1m": 0.083,
-        "completion_per_1m": 0.122
+        "prompt_per_token": "8.5E-8",
+        "completion_per_token": "1.25E-7",
+        "prompt_per_1m": 0.085,
+        "completion_per_1m": 0.125
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -20735,10 +21278,10 @@
       "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "2.5E-7",
-        "completion_per_token": "0.00000243",
-        "prompt_per_1m": 0.25,
-        "completion_per_1m": 2.43
+        "prompt_per_token": "4.5E-7",
+        "completion_per_token": "0.0000032",
+        "prompt_per_1m": 0.45,
+        "completion_per_1m": 3.2
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -20794,10 +21337,10 @@
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "context_length": 262144,
       "pricing": {
-        "prompt_per_token": "1.17E-7",
-        "completion_per_token": "8.78E-7",
-        "prompt_per_1m": 0.117,
-        "completion_per_1m": 0.878
+        "prompt_per_token": "1.2E-7",
+        "completion_per_token": "9E-7",
+        "prompt_per_1m": 0.12,
+        "completion_per_1m": 0.9
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -21161,7 +21704,8 @@
       "reasoning": {
         "mandatory": false,
         "default_enabled": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "qwen",
@@ -21555,10 +22099,10 @@
       "context_length": 1048576,
       "provider_slug": "qwen",
       "pricing": {
-        "prompt_per_token": "6E-8",
-        "completion_per_token": "3.6E-7",
-        "prompt_per_1m": 0.06,
-        "completion_per_1m": 0.36
+        "prompt_per_token": "2E-8",
+        "completion_per_token": "1.5E-7",
+        "prompt_per_1m": 0.02,
+        "completion_per_1m": 0.15
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -21711,7 +22255,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "id": "recursive/flint-v1.1:free",
@@ -21776,10 +22321,10 @@
       "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "3E-7",
-        "completion_per_token": "0.000001",
-        "prompt_per_1m": 0.3,
-        "completion_per_1m": 1.0
+        "prompt_per_token": "1.25E-7",
+        "completion_per_token": "4E-7",
+        "prompt_per_1m": 0.125,
+        "completion_per_1m": 0.4
       },
       "architecture": {
         "modality": "text->text",
@@ -22053,7 +22598,8 @@
         "top_k",
         "top_logprobs",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "id": "ricursiveai/ripple-65b-preview",
@@ -22413,7 +22959,8 @@
         "temperature",
         "top_k",
         "top_p"
-      ]
+      ],
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "scaledown",
@@ -22717,7 +23264,8 @@
           "none"
         ],
         "default_effort": "low"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "x-ai",
@@ -22949,7 +23497,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "stepfun",
@@ -22995,7 +23544,8 @@
       ],
       "reasoning": {
         "mandatory": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "stepfun",
@@ -23122,7 +23672,8 @@
           "low"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "tencent",
@@ -23168,7 +23719,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "tencent",
@@ -23349,7 +23901,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "tencent",
@@ -23402,7 +23955,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "id": "tencent/hy4-flash",
@@ -23419,10 +23973,10 @@
       "context_length": 1048576,
       "provider_slug": "tencent",
       "pricing": {
-        "prompt_per_token": "7E-8",
-        "completion_per_token": "2.81E-7",
-        "prompt_per_1m": 0.07,
-        "completion_per_1m": 0.281
+        "prompt_per_token": "3.5E-8",
+        "completion_per_token": "1.405E-7",
+        "prompt_per_1m": 0.035,
+        "completion_per_1m": 0.1405
       },
       "architecture": {
         "modality": "text+image->text",
@@ -23515,7 +24069,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "thedrummer",
@@ -23677,10 +24232,10 @@
       "description": "Inkling is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 41B active parameters out of 975B total. It is designed for general-purpose reasoning, coding, agentic and tool-use systems,...",
       "context_length": 524288,
       "pricing": {
-        "prompt_per_token": "0.000001",
-        "completion_per_token": "0.00000405",
-        "prompt_per_1m": 1.0,
-        "completion_per_1m": 4.05
+        "prompt_per_token": "0.0000012",
+        "completion_per_token": "0.000005",
+        "prompt_per_1m": 1.2,
+        "completion_per_1m": 5.0
       },
       "architecture": {
         "modality": "text+image+audio->text",
@@ -23782,7 +24337,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
@@ -23978,7 +24534,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "thinkingmachines",
@@ -24038,7 +24595,8 @@
           "none"
         ],
         "default_effort": "high"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "id": "stealth/tinsel-alpha",
@@ -24091,7 +24649,8 @@
           "max"
         ],
         "default_effort": "max"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "upstage",
@@ -24152,7 +24711,8 @@
           "none"
         ],
         "default_effort": "medium"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "id": "upstage/solar-mini-4-5",
@@ -24169,10 +24729,10 @@
       "context_length": 524288,
       "provider_slug": "upstage",
       "pricing": {
-        "prompt_per_token": "1E-8",
-        "completion_per_token": "4E-8",
-        "prompt_per_1m": 0.01,
-        "completion_per_1m": 0.04
+        "prompt_per_token": "3E-8",
+        "completion_per_token": "1.2E-7",
+        "prompt_per_1m": 0.03,
+        "completion_per_1m": 0.12
       },
       "architecture": {
         "modality": "text->text",
@@ -24351,10 +24911,10 @@
       "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving...",
       "context_length": 128000,
       "pricing": {
-        "prompt_per_token": "2E-7",
-        "completion_per_token": "9E-7",
-        "prompt_per_1m": 0.2,
-        "completion_per_1m": 0.9
+        "prompt_per_token": "1E-7",
+        "completion_per_token": "4.5E-7",
+        "prompt_per_1m": 0.1,
+        "completion_per_1m": 0.45
       },
       "architecture": {
         "modality": "text->text",
@@ -24527,7 +25087,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "xiaomi",
@@ -24576,7 +25137,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "xiaomi",
@@ -24851,7 +25413,8 @@
       "reasoning": {
         "mandatory": false,
         "default_enabled": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "z-ai",
@@ -24897,7 +25460,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "z-ai",
@@ -24999,7 +25563,8 @@
       ],
       "reasoning": {
         "mandatory": false
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "z-ai",
@@ -25238,10 +25803,10 @@
       "description": "GLM-5 is Z.ai’s flagship open-source foundation model engineered for complex systems design and long-horizon agent workflows. Built for expert developers, it delivers production-grade performance on large-scale programming tasks, rivaling leading...",
       "context_length": 204800,
       "pricing": {
-        "prompt_per_token": "0.000001",
-        "completion_per_token": "0.0000032",
-        "prompt_per_1m": 1.0,
-        "completion_per_1m": 3.2
+        "prompt_per_token": "6E-7",
+        "completion_per_token": "0.00000192",
+        "prompt_per_1m": 0.6,
+        "completion_per_1m": 1.92
       },
       "architecture": {
         "modality": "text->text",
@@ -25321,7 +25886,8 @@
       "reasoning": {
         "mandatory": false,
         "default_enabled": true
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "z-ai",
@@ -25340,10 +25906,10 @@
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "context_length": 204800,
       "pricing": {
-        "prompt_per_token": "8.498E-7",
-        "completion_per_token": "0.0000026708",
-        "prompt_per_1m": 0.8498,
-        "completion_per_1m": 2.6708
+        "prompt_per_token": "9.66E-7",
+        "completion_per_token": "0.000003036",
+        "prompt_per_1m": 0.966,
+        "completion_per_1m": 3.036
       },
       "architecture": {
         "modality": "text->text",
@@ -25397,10 +25963,10 @@
       "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "7E-9",
-        "completion_per_token": "0.0000058",
-        "prompt_per_1m": 0.007,
-        "completion_per_1m": 5.8
+        "prompt_per_token": "6.2E-7",
+        "completion_per_token": "0.00000242",
+        "prompt_per_1m": 0.62,
+        "completion_per_1m": 2.42
       },
       "architecture": {
         "modality": "text->text",
@@ -25462,10 +26028,10 @@
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "6.97E-8",
-        "completion_per_token": "0.0000014",
-        "prompt_per_1m": 0.0697,
-        "completion_per_1m": 1.4
+        "prompt_per_token": "4.5E-7",
+        "completion_per_token": "0.000002",
+        "prompt_per_1m": 0.45,
+        "completion_per_1m": 2.0
       },
       "architecture": {
         "modality": "text->text",
@@ -25570,6 +26136,66 @@
           "low"
         ],
         "default_effort": "max"
+      },
+      "catalog_unavailable": true
+    },
+    {
+      "id": "z-ai/glm-5.3:free",
+      "created": 1787086655,
+      "canonical_slug": "z-ai/glm-5.3-20260816",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "expiration_date": null,
+      "name": "Z.ai: GLM 5.3 (free)",
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+      "context_length": 1048576,
+      "provider_slug": "z-ai",
+      "pricing": {
+        "prompt_per_token": "0",
+        "completion_per_token": "0",
+        "prompt_per_1m": 0.0,
+        "completion_per_1m": 0.0
+      },
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "max"
       }
     },
     {
@@ -25589,10 +26215,10 @@
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "3.99E-8",
-        "completion_per_token": "7.84E-8",
-        "prompt_per_1m": 0.0399,
-        "completion_per_1m": 0.0784
+        "prompt_per_token": "7.5E-8",
+        "completion_per_token": "2.5E-7",
+        "prompt_per_1m": 0.075,
+        "completion_per_1m": 0.25
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -25703,7 +26329,8 @@
           "low"
         ],
         "default_effort": "max"
-      }
+      },
+      "catalog_unavailable": true
     },
     {
       "provider_slug": "z-ai",
@@ -25951,10 +26578,10 @@
       "description": "This model always redirects to the latest model in the GLM Flash family.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "3.99E-8",
-        "completion_per_token": "7.84E-8",
-        "prompt_per_1m": 0.0399,
-        "completion_per_1m": 0.0784
+        "prompt_per_token": "7.5E-8",
+        "completion_per_token": "2.5E-7",
+        "prompt_per_1m": 0.075,
+        "completion_per_1m": 0.25
       },
       "architecture": {
         "modality": "text+image+video->text",
@@ -26018,10 +26645,10 @@
       "description": "This model always redirects to the latest GLM model from Z.ai.",
       "context_length": 1048576,
       "pricing": {
-        "prompt_per_token": "0.0000012",
-        "completion_per_token": "0.000004",
-        "prompt_per_1m": 1.2,
-        "completion_per_1m": 4.0
+        "prompt_per_token": "0.0000014",
+        "completion_per_token": "0.0000044",
+        "prompt_per_1m": 1.4,
+        "completion_per_1m": 4.4
       },
       "architecture": {
         "modality": "text->text",
